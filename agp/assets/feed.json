@@ -1,9 +1,25 @@
 {
- "updatedAt": "2026-11-21T20:29:35.700388Z",
+ "updatedAt": "2026-11-23T23:46:48.057434Z",
  "live": true,
  "generator": "build_feed.py",
  "windowDays": 7,
  "stories": [
+  {
+   "title": "Congress is ‘out of time’ to decide on reconciliation, needs to settle topline spending: Sen. Coons",
+   "url": "https://breakingdefense.com/2026/11/congress-is-out-of-time-to-decide-on-reconciliation-needs-to-settle-topline-spending-sen-coons/",
+   "source": "Breaking Defense",
+   "category": "Congress and Legislation",
+   "published": "2026-11-23T18:01:00Z",
+   "why": "“If we could get to a bipartisan topline, we could spend the time from Thanksgiving to the end of the year getting a lot of this finished,” said Sen."
+  },
+  {
+   "title": "Intelligence chief Jay Clayton to lead White House cyber office in interim capacity",
+   "url": "https://www.govexec.com/management/2026/11/intelligence-chief-jay-clayton-lead-white-house-cyber-office-interim-capacity/417407/",
+   "source": "Government Executive",
+   "category": "Cyber and Technology Risk",
+   "published": "2026-11-23T15:57:00Z",
+   "why": "Clayton would add the temporary assignment to his intelligence and AI duties while Kirsten Davies seeks Senate confirmation as national cyber director."
+  },
   {
    "title": "What Ukraine Hath Wrought: Lessons for War, If We’re Listening",
    "url": "https://warontherocks.com/what-ukraine-hath-wrought-lessons-for-war-if-were-listening/",
@@ -13,28 +29,12 @@
    "why": "Four years into Russia’s war against Ukraine, what should the U.S."
   },
   {
-   "title": "What Can Congress Do to Stop the Iran War?",
-   "url": "https://www.justsecurity.org/165403/what-can-congress-do-stop-iran-war/?utm_source=rss&utm_medium=rss&utm_campaign=what-can-congress-do-stop-iran-war",
-   "source": "Just Security",
-   "category": "Congress and Legislation",
-   "published": "2026-11-20T13:14:06Z",
-   "why": "Brian Finucane and Tess Bridgeman discuss what authorities Congress could use to try to force the Trump administration to end the war in Iran."
-  },
-  {
    "title": "FDA will have to wait for a permanent commissioner as Trump withdraws nominee",
    "url": "https://www.govexec.com/management/2026/11/white-house-pulls-fda-nominee-leaving-agency-without-permanent-leader/417345/",
    "source": "Government Executive",
    "category": "Congress and Legislation",
    "published": "2026-11-20T13:00:00Z",
    "why": "Sen."
-  },
-  {
-   "title": "Capitol agenda: Dems draft a curb on Iran war cash",
-   "url": "https://www.politico.com/live-updates/2026/11/20/congress/dems-draft-curb-iran-war-cash-01177693",
-   "source": "Politico Congress",
-   "category": "Geopolitics and Global Risk",
-   "published": "2026-11-20T09:44:00Z",
-   "why": "A group of Democrats are closing in on a proposal to cut off Iran war funding as part of a spending deal that would avert a government shutdown in three weeks."
   },
   {
    "title": "White House fires cyber director in wake of outages, sources say",
