@@ -1,9 +1,25 @@
 {
- "updatedAt": "2026-11-23T23:46:48.057434Z",
+ "updatedAt": "2026-11-24T22:18:36.957100Z",
  "live": true,
  "generator": "build_feed.py",
  "windowDays": 7,
  "stories": [
+  {
+   "title": "The president and Congress must forge a common US strategy on Ukraine",
+   "url": "https://www.atlanticcouncil.org/blogs/ukrainealert/president-and-congress-must-forge-a-common-us-strategy-on-ukraine/",
+   "source": "Atlantic Council",
+   "category": "Congress and Legislation",
+   "published": "2026-11-24T20:16:13Z",
+   "why": "The Democratic party’s electoral victory on November 3 and future control of the Senate and House of Representatives create an opening to form a bipartisan..."
+  },
+  {
+   "title": "White House seeks funding exemptions for Golden Dome, Trump battleship in next funding stopgap",
+   "url": "https://breakingdefense.com/2026/11/white-house-seeks-funding-exemptions-for-golden-dome-trump-battleship-in-next-funding-stopgap/",
+   "source": "Breaking Defense",
+   "category": "White House and Agencies",
+   "published": "2026-11-24T16:30:00Z",
+   "why": "The Pentagon’s munitions ramp up could also face turmoil if anomalies for key programs are not approved, the White House warned."
+  },
   {
    "title": "Congress is ‘out of time’ to decide on reconciliation, needs to settle topline spending: Sen. Coons",
    "url": "https://breakingdefense.com/2026/11/congress-is-out-of-time-to-decide-on-reconciliation-needs-to-settle-topline-spending-sen-coons/",
@@ -45,28 +61,12 @@
    "why": "Sean Cairncross is to be replaced by Pentagon's CIO; doubts grow about CISA nominee."
   },
   {
-   "title": "Dems call CISA nominee ‘disqualified’ after nomination hearing",
-   "url": "https://cyberscoop.com/michael-losapio-cisa-confirmation-hearing/",
-   "source": "CyberScoop",
-   "category": "Cyber and Technology Risk",
-   "published": "2026-11-19T17:11:34Z",
-   "why": "Michael LoSapio, the Palantir executive and Trump administration nominee for CISA, sparred with Democrats on the committee over who won the 2020 election, Jan."
-  },
-  {
-   "title": "Appropriators slash Trump’s $17B Golden Dome request in draft bill",
-   "url": "https://www.defenseone.com/policy/2026/11/appropriators-slash-trumps-17b-golden-dome-request-draft-bill/417326/",
-   "source": "Defense One",
-   "category": "Congress and Legislation",
-   "published": "2026-11-19T07:36:22Z",
-   "why": "GOP-led committee says reliance on reconciliation “threatens” the missile defense program’s success."
-  },
-  {
-   "title": "Spending Isn’t Deterrence: Fixing Germany’s Procurement Machine",
-   "url": "https://warontherocks.com/cogs-of-war/spending-isnt-deterrence-fixing-germanys-procurement-machine/",
+   "title": "Handshakes Without Headway",
+   "url": "https://warontherocks.com/handshakes-without-headway/",
    "source": "War on the Rocks",
    "category": "Geopolitics and Global Risk",
-   "published": "2026-11-17T09:00:48Z",
-   "why": "In 2026, Germany is spending a record €125 billion on defense, second only to the United States among NATO allies, and its core defense budget is set to reach..."
+   "published": "2026-11-19T20:17:57Z",
+   "why": "Welcome to The Adversarial."
   }
  ]
 }
