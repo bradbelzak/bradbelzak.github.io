@@ -1,9 +1,17 @@
 {
- "updatedAt": "2026-11-24T22:18:36.957100Z",
+ "updatedAt": "2026-11-25T21:35:07.567568Z",
  "live": true,
  "generator": "build_feed.py",
  "windowDays": 7,
  "stories": [
+  {
+   "title": "Don’t Let China Hawks Exploit the Nvidia Scandal",
+   "url": "https://foreignpolicy.com/2026/11/25/nvidia-jensen-huang-china-trump-chips-peace/",
+   "source": "Foreign Policy",
+   "category": "Geopolitics and Global Risk",
+   "published": "2026-11-25T14:55:59Z",
+   "why": "Export controls aren’t working, and U.S.-China cooperation remains the better path."
+  },
   {
    "title": "The president and Congress must forge a common US strategy on Ukraine",
    "url": "https://www.atlanticcouncil.org/blogs/ukrainealert/president-and-congress-must-forge-a-common-us-strategy-on-ukraine/",
@@ -19,14 +27,6 @@
    "category": "White House and Agencies",
    "published": "2026-11-24T16:30:00Z",
    "why": "The Pentagon’s munitions ramp up could also face turmoil if anomalies for key programs are not approved, the White House warned."
-  },
-  {
-   "title": "Congress is ‘out of time’ to decide on reconciliation, needs to settle topline spending: Sen. Coons",
-   "url": "https://breakingdefense.com/2026/11/congress-is-out-of-time-to-decide-on-reconciliation-needs-to-settle-topline-spending-sen-coons/",
-   "source": "Breaking Defense",
-   "category": "Congress and Legislation",
-   "published": "2026-11-23T18:01:00Z",
-   "why": "“If we could get to a bipartisan topline, we could spend the time from Thanksgiving to the end of the year getting a lot of this finished,” said Sen."
   },
   {
    "title": "Intelligence chief Jay Clayton to lead White House cyber office in interim capacity",
