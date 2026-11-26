@@ -1,9 +1,17 @@
 {
- "updatedAt": "2026-11-25T21:35:07.567568Z",
+ "updatedAt": "2026-11-26T00:57:33.030434Z",
  "live": true,
  "generator": "build_feed.py",
  "windowDays": 7,
  "stories": [
+  {
+   "title": "Tariff Man Strikes Again",
+   "url": "https://foreignpolicy.com/2026/11/25/trump-new-tariffs-section-301-china-eu-india-abrego-garcia-deportation-spain/",
+   "source": "Foreign Policy",
+   "category": "Trade, Tariffs and Sanctions",
+   "published": "2026-11-25T23:07:50Z",
+   "why": "The Trump administration unveils new proposed tariffs on 14 economies, from China to the European Union."
+  },
   {
    "title": "Don’t Let China Hawks Exploit the Nvidia Scandal",
    "url": "https://foreignpolicy.com/2026/11/25/nvidia-jensen-huang-china-trump-chips-peace/",
@@ -11,14 +19,6 @@
    "category": "Geopolitics and Global Risk",
    "published": "2026-11-25T14:55:59Z",
    "why": "Export controls aren’t working, and U.S.-China cooperation remains the better path."
-  },
-  {
-   "title": "The president and Congress must forge a common US strategy on Ukraine",
-   "url": "https://www.atlanticcouncil.org/blogs/ukrainealert/president-and-congress-must-forge-a-common-us-strategy-on-ukraine/",
-   "source": "Atlantic Council",
-   "category": "Congress and Legislation",
-   "published": "2026-11-24T20:16:13Z",
-   "why": "The Democratic party’s electoral victory on November 3 and future control of the Senate and House of Representatives create an opening to form a bipartisan..."
   },
   {
    "title": "White House seeks funding exemptions for Golden Dome, Trump battleship in next funding stopgap",
