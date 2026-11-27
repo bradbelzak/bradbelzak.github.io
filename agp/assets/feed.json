@@ -1,9 +1,25 @@
 {
- "updatedAt": "2026-11-27T04:09:51.585186Z",
+ "updatedAt": "2026-11-27T21:05:34.856564Z",
  "live": true,
  "generator": "build_feed.py",
  "windowDays": 7,
  "stories": [
+  {
+   "title": "Latin America’s ‘Orange Wave’ Is Not Spurning China",
+   "url": "https://foreignpolicy.com/2026/11/27/latin-america-trump-china-right-wing-economics-orange-wave/",
+   "source": "Foreign Policy",
+   "category": "Geopolitics and Global Risk",
+   "published": "2026-11-27T11:00:22Z",
+   "why": "It makes little economic sense for Trump’s right-wing allies to cut ties with Beijing."
+  },
+  {
+   "title": "Treasury FinCEN systems latest to be hit by cyber incident",
+   "url": "https://federalnewsnetwork.com/cybersecurity/2026/11/treasury-fincen-systems-latest-to-be-hit-by-cyber-incident/",
+   "source": "Federal News Network",
+   "category": "Cyber and Technology Risk",
+   "published": "2026-11-26T17:38:27Z",
+   "why": "Meanwhile, the White House says it is reorganizing its operational and policy structure for cyber after a leadership shake-up."
+  },
   {
    "title": "Tariff Man Strikes Again",
    "url": "https://foreignpolicy.com/2026/11/25/trump-new-tariffs-section-301-china-eu-india-abrego-garcia-deportation-spain/",
@@ -51,22 +67,6 @@
    "category": "Cyber and Technology Risk",
    "published": "2026-11-23T15:57:00Z",
    "why": "Clayton would add the temporary assignment to his intelligence and AI duties while Kirsten Davies seeks Senate confirmation as national cyber director."
-  },
-  {
-   "title": "What Ukraine Hath Wrought: Lessons for War, If We’re Listening",
-   "url": "https://warontherocks.com/what-ukraine-hath-wrought-lessons-for-war-if-were-listening/",
-   "source": "War on the Rocks",
-   "category": "Geopolitics and Global Risk",
-   "published": "2026-11-20T17:18:04Z",
-   "why": "Four years into Russia’s war against Ukraine, what should the U.S."
-  },
-  {
-   "title": "FDA will have to wait for a permanent commissioner as Trump withdraws nominee",
-   "url": "https://www.govexec.com/management/2026/11/white-house-pulls-fda-nominee-leaving-agency-without-permanent-leader/417345/",
-   "source": "Government Executive",
-   "category": "Congress and Legislation",
-   "published": "2026-11-20T13:00:00Z",
-   "why": "Sen."
   }
  ]
 }
