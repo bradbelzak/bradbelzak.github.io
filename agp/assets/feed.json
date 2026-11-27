@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-26T21:24:12.983695Z",
+ "updatedAt": "2026-11-27T04:09:51.585186Z",
  "live": true,
  "generator": "build_feed.py",
  "windowDays": 7,
@@ -27,6 +27,14 @@
    "category": "Congress and Legislation",
    "published": "2026-11-24T20:07:39Z",
    "why": "US efforts to end Russia's war require a tougher stance on the Chinese firms helping Moscow offshore dual-use production."
+  },
+  {
+   "title": "House duo wants oversight for self-improving AI models",
+   "url": "https://www.politico.com/live-updates/2026/11/24/congress/house-oversight-self-improving-ai-01181751",
+   "source": "Politico Congress",
+   "category": "Defense and National Security",
+   "published": "2026-11-24T17:46:09Z",
+   "why": "A new proposal would compel leading artificial intelligence companies to give the government quarterly reports on how much of their research is conducted by AI..."
   },
   {
    "title": "White House seeks funding exemptions for Golden Dome, Trump battleship in next funding stopgap",
@@ -59,14 +67,6 @@
    "category": "Congress and Legislation",
    "published": "2026-11-20T13:00:00Z",
    "why": "Sen."
-  },
-  {
-   "title": "White House fires cyber director in wake of outages, sources say",
-   "url": "https://www.defenseone.com/policy/2026/11/pentagon-cio-replaces-white-house-cyber-director-sean-cairncross-major-shakeup/417359/",
-   "source": "Defense One",
-   "category": "Cyber and Technology Risk",
-   "published": "2026-11-20T01:00:00Z",
-   "why": "Sean Cairncross is to be replaced by Pentagon's CIO; doubts grow about CISA nominee."
   }
  ]
 }
