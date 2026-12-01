@@ -1,9 +1,57 @@
 {
- "updatedAt": "2026-11-27T21:05:34.856564Z",
+ "updatedAt": "2026-12-01T01:48:36.710239Z",
  "live": true,
  "generator": "build_feed.py",
  "windowDays": 7,
  "stories": [
+  {
+   "title": "Trump EO on contractors talking to Congress raises key compliance questions",
+   "url": "https://federalnewsnetwork.com/agency-oversight/2026/11/trump-eo-on-contractors-talking-to-congress-raises-key-compliance-questions/",
+   "source": "Federal News Network",
+   "category": "Congress and Legislation",
+   "published": "2026-12-01T00:27:45Z",
+   "why": "The new EO has sparked concerns that political battles between the Trump administration and lawmakers could cause more chaos for federal contractors."
+  },
+  {
+   "title": "Inside Ukraine’s Underground War",
+   "url": "https://foreignpolicy.com/2026/11/30/ukraine-war-operation-veles-tunnels-underground-pipelines/",
+   "source": "Foreign Policy",
+   "category": "Geopolitics and Global Risk",
+   "published": "2026-11-30T20:32:09Z",
+   "why": "A months-long operation saw Ukrainian troops smash through Russian defenses within a former gas pipeline measuring just four feet in diameter."
+  },
+  {
+   "title": "Former federal employees urged to apply for thousands of congressional staff jobs",
+   "url": "https://www.govexec.com/workforce/2026/11/former-federal-employees-urged-apply-thousands-congressional-staff-jobs/417462/",
+   "source": "Government Executive",
+   "category": "Congress and Legislation",
+   "published": "2026-11-30T20:07:35Z",
+   "why": "Lawmakers and legislative branch experts contend that insights from ex-agency staffers can improve government oversight as well as the implementation of..."
+  },
+  {
+   "title": "Senate Judiciary Committee sets sights on FOIA process reform",
+   "url": "https://federalnewsnetwork.com/federal-newscast/2026/11/senate-judiciary-committee-sets-sight-on-foia-process-reform/",
+   "source": "Federal News Network",
+   "category": "Congress and Legislation",
+   "published": "2026-11-30T16:22:54Z",
+   "why": "Lawmakers say the bill will help hold government agencies more accountable and improve transparency."
+  },
+  {
+   "title": "The Anatomy of a Near Miss in the AI Era: When and How Algorithms Will Go Wrong in National Security",
+   "url": "https://warontherocks.com/the-anatomy-of-a-near-miss-in-the-ai-era-when-and-how-algorithms-will-go-wrong-in-national-security/",
+   "source": "War on the Rocks",
+   "category": "Geopolitics and Global Risk",
+   "published": "2026-11-30T08:30:13Z",
+   "why": "In spring 2026, during hostilities with Iran, an erroneous AI-assisted assessment brought U.S."
+  },
+  {
+   "title": "Robot Scaling Needs Allied Industrial Cooperation, Not Just Onshoring",
+   "url": "https://warontherocks.com/cogs-of-war/robot-scaling-needs-allied-industrial-cooperation-not-just-onshoring/",
+   "source": "War on the Rocks",
+   "category": "Trade, Tariffs and Sanctions",
+   "published": "2026-11-30T08:00:53Z",
+   "why": "On Oct."
+  },
   {
    "title": "Latin America’s ‘Orange Wave’ Is Not Spurning China",
    "url": "https://foreignpolicy.com/2026/11/27/latin-america-trump-china-right-wing-economics-orange-wave/",
@@ -13,60 +61,12 @@
    "why": "It makes little economic sense for Trump’s right-wing allies to cut ties with Beijing."
   },
   {
-   "title": "Treasury FinCEN systems latest to be hit by cyber incident",
-   "url": "https://federalnewsnetwork.com/cybersecurity/2026/11/treasury-fincen-systems-latest-to-be-hit-by-cyber-incident/",
-   "source": "Federal News Network",
-   "category": "Cyber and Technology Risk",
-   "published": "2026-11-26T17:38:27Z",
-   "why": "Meanwhile, the White House says it is reorganizing its operational and policy structure for cyber after a leadership shake-up."
-  },
-  {
-   "title": "Tariff Man Strikes Again",
-   "url": "https://foreignpolicy.com/2026/11/25/trump-new-tariffs-section-301-china-eu-india-abrego-garcia-deportation-spain/",
-   "source": "Foreign Policy",
-   "category": "Trade, Tariffs and Sanctions",
-   "published": "2026-11-25T23:07:50Z",
-   "why": "The Trump administration unveils new proposed tariffs on 14 economies, from China to the European Union."
-  },
-  {
-   "title": "The president and Congress must forge a common US strategy on Ukraine",
-   "url": "https://www.atlanticcouncil.org/blogs/ukrainealert/president-and-congress-must-forge-a-common-us-strategy-on-ukraine/",
-   "source": "Atlantic Council",
-   "category": "Congress and Legislation",
-   "published": "2026-11-24T20:16:13Z",
-   "why": "The Democratic party’s electoral victory on November 3 and future control of the Senate and House of Representatives create an opening to form a bipartisan..."
-  },
-  {
-   "title": "What Congress can do about China’s support for Russia’s war",
-   "url": "https://www.atlanticcouncil.org/dispatches/what-congress-can-do-about-chinas-support-for-russias-war/",
-   "source": "Atlantic Council",
-   "category": "Congress and Legislation",
-   "published": "2026-11-24T20:07:39Z",
-   "why": "US efforts to end Russia's war require a tougher stance on the Chinese firms helping Moscow offshore dual-use production."
-  },
-  {
-   "title": "House duo wants oversight for self-improving AI models",
-   "url": "https://www.politico.com/live-updates/2026/11/24/congress/house-oversight-self-improving-ai-01181751",
-   "source": "Politico Congress",
-   "category": "Defense and National Security",
-   "published": "2026-11-24T17:46:09Z",
-   "why": "A new proposal would compel leading artificial intelligence companies to give the government quarterly reports on how much of their research is conducted by AI..."
-  },
-  {
-   "title": "White House seeks funding exemptions for Golden Dome, Trump battleship in next funding stopgap",
-   "url": "https://breakingdefense.com/2026/11/white-house-seeks-funding-exemptions-for-golden-dome-trump-battleship-in-next-funding-stopgap/",
+   "title": "Israel increases defense budget by $5 billion as concerns continue over future funding",
+   "url": "https://breakingdefense.com/2026/11/israel-increases-defense-budget-by-5-billion-as-concerns-continue-over-future-funding/",
    "source": "Breaking Defense",
-   "category": "White House and Agencies",
-   "published": "2026-11-24T16:30:00Z",
-   "why": "The Pentagon’s munitions ramp up could also face turmoil if anomalies for key programs are not approved, the White House warned."
-  },
-  {
-   "title": "Intelligence chief Jay Clayton to lead White House cyber office in interim capacity",
-   "url": "https://www.govexec.com/management/2026/11/intelligence-chief-jay-clayton-lead-white-house-cyber-office-interim-capacity/417407/",
-   "source": "Government Executive",
-   "category": "Cyber and Technology Risk",
-   "published": "2026-11-23T15:57:00Z",
-   "why": "Clayton would add the temporary assignment to his intelligence and AI duties while Kirsten Davies seeks Senate confirmation as national cyber director."
+   "category": "Geopolitics and Global Risk",
+   "published": "2026-11-25T17:30:00Z",
+   "why": "Israel has scrambled several times this year to increase its defense spending, at the cost of other priorities."
   }
  ]
 }
