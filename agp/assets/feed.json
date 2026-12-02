@@ -1,9 +1,17 @@
 {
- "updatedAt": "2026-12-02T10:43:13.041640Z",
+ "updatedAt": "2026-12-02T14:23:59.417100Z",
  "live": true,
  "generator": "build_feed.py",
  "windowDays": 7,
  "stories": [
+  {
+   "title": "Capitol agenda: Senators get serious on Iran war curbs",
+   "url": "https://www.politico.com/live-updates/2026/12/02/congress/senators-get-serious-iran-war-curbs-01188259",
+   "source": "Politico Congress",
+   "category": "Geopolitics and Global Risk",
+   "published": "2026-12-02T13:00:00Z",
+   "why": "Some Senate Democrats are pitching their Republican counterparts with a swap: cut off money for offensive operations against Iran in exchange for more defense..."
+  },
   {
    "title": "Presidential Determination on Eligibility of the Syrian Arab Republic To Receive Defense Articles and Defense Services Under the Foreign Assistance Act of 1961 and the Arms Export Control Act",
    "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24499/presidential-determination-on-eligibility-of-the-syrian-arab-republic-to-receive-defense-articles",
@@ -11,14 +19,6 @@
    "category": "Trade, Tariffs and Sanctions",
    "published": "2026-12-02T12:00:00Z",
    "why": "Presidential determination published in the Federal Register."
-  },
-  {
-   "title": "A triumphant Chuck Schumer dives into Iran funding brawl",
-   "url": "https://www.politico.com/news/2026/12/02/chuck-schumer-iran-war-funding-01188178",
-   "source": "Politico Congress",
-   "category": "Geopolitics and Global Risk",
-   "published": "2026-12-02T09:45:00Z",
-   "why": "With a fresh leadership mandate for 2027, the top Senate Democrat needs to figure out how to close out 2026."
   },
   {
    "title": "Senate Democrats propose adding Iran War funding restrictions to CR",
