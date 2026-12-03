@@ -1,9 +1,17 @@
 {
- "updatedAt": "2026-12-03T18:45:43.957308Z",
+ "updatedAt": "2026-12-03T21:28:30.574827Z",
  "live": true,
  "generator": "build_feed.py",
  "windowDays": 7,
  "stories": [
+  {
+   "title": "Five ways European defense has changed since Russia’s invasion of Ukraine",
+   "url": "https://www.atlanticcouncil.org/dispatches/five-ways-european-defense-has-changed-since-russias-invasion-of-ukraine/",
+   "source": "Atlantic Council",
+   "category": "Geopolitics and Global Risk",
+   "published": "2026-12-03T20:18:54Z",
+   "why": "The NATO foreign ministers meeting offered a measure of which taboos in Europe’s policy toward Russian aggression have eased and which have held firm."
+  },
   {
    "title": "Most of You Are Wrong: Bureaucracy Will Win Us the Next Drone War. Seriously.",
    "url": "https://warontherocks.com/cogs-of-war/most-of-you-are-wrong-bureaucracy-will-win-us-the-next-drone-war-seriously/",
@@ -51,14 +59,6 @@
    "category": "Trade, Tariffs and Sanctions",
    "published": "2026-12-02T12:00:00Z",
    "why": "Presidential determination published in the Federal Register."
-  },
-  {
-   "title": "Iran war, divergent funding plans cloud year-end spending deal",
-   "url": "https://rollcall.com/2026/12/01/iran-war-divergent-funding-plans-cloud-year-end-spending-deal",
-   "source": "Roll Call",
-   "category": "Geopolitics and Global Risk",
-   "published": "2026-12-01T20:38:18Z",
-   "why": "Push by Democrats to block funding for the Iran war is among the pending obstacles"
   },
   {
    "title": "The Anatomy of a Near Miss in the AI Era: When and How Algorithms Will Go Wrong in National Security",
