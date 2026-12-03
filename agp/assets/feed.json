@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-03T14:58:38.072530Z",
+ "updatedAt": "2026-12-03T18:45:43.957308Z",
  "live": true,
  "generator": "build_feed.py",
  "windowDays": 7,
@@ -11,14 +11,6 @@
    "category": "Defense and National Security",
    "published": "2026-12-03T09:00:29Z",
    "why": "When people think about the state of U.S."
-  },
-  {
-   "title": "Momentum grows for Iran war funding guardrails ahead of shutdown deadline",
-   "url": "https://www.politico.com/news/2026/12/02/iran-war-funding-government-shutdown-01190675",
-   "source": "Politico Congress",
-   "category": "Congress and Legislation",
-   "published": "2026-12-02T23:38:19Z",
-   "why": "GOP senators say they are warming to a trade for defense dollars in exchange for some guardrails on Iran war funding."
   },
   {
    "title": "The Iran War Is Weakening Trump’s Top Allies",
@@ -37,20 +29,28 @@
    "why": "Jensen Huang’s return to Nvidia has exposed US dependence on a single chipmaker—and on Taiwan."
   },
   {
+   "title": "NATO cyberdefense spending rises 10X as AI threats grow, official says",
+   "url": "https://www.defenseone.com/threats/2026/12/nato-cyberdefense-spending-ai/417523/",
+   "source": "Defense One",
+   "category": "Cyber and Technology Risk",
+   "published": "2026-12-02T17:00:00Z",
+   "why": "AI was used in recent penetrations of U.S., Canadian systems—and is being used by alliance defenders to find weaknesses in their own systems."
+  },
+  {
+   "title": "GAO nominee in jeopardy as Ueland pulled from floor package",
+   "url": "https://rollcall.com/2026/12/02/gao-nominee-in-jeopardy-as-ueland-pulled-from-floor-package",
+   "source": "Roll Call",
+   "category": "Congress and Legislation",
+   "published": "2026-12-02T12:01:04Z",
+   "why": "Path to confirmation unclear for Trump budget official and longtime Senate aide"
+  },
+  {
    "title": "Presidential Determination on Eligibility of the Syrian Arab Republic To Receive Defense Articles and Defense Services Under the Foreign Assistance Act of 1961 and the Arms Export Control Act",
    "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24499/presidential-determination-on-eligibility-of-the-syrian-arab-republic-to-receive-defense-articles",
    "source": "Federal Register - Executive Office of the President",
    "category": "Trade, Tariffs and Sanctions",
    "published": "2026-12-02T12:00:00Z",
    "why": "Presidential determination published in the Federal Register."
-  },
-  {
-   "title": "Senate Democrats propose adding Iran War funding restrictions to CR",
-   "url": "https://breakingdefense.com/2026/12/senate-democrats-propose-adding-iran-war-funding-restrictions-to-cr/",
-   "source": "Breaking Defense",
-   "category": "Congress and Legislation",
-   "published": "2026-12-02T00:03:48Z",
-   "why": "One of the sponsors, Sen."
   },
   {
    "title": "Iran war, divergent funding plans cloud year-end spending deal",
