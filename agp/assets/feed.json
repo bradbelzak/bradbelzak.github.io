@@ -1,9 +1,17 @@
 {
- "updatedAt": "2026-12-04T20:41:46.670680Z",
+ "updatedAt": "2026-12-04T23:50:51.582666Z",
  "live": true,
  "generator": "build_feed.py",
  "windowDays": 7,
  "stories": [
+  {
+   "title": "Russia’s war has transformed Ukraine into Europe’s newest middle power",
+   "url": "https://www.atlanticcouncil.org/blogs/ukrainealert/russias-war-has-transformed-ukraine-into-europes-newest-middle-power/",
+   "source": "Atlantic Council",
+   "category": "Geopolitics and Global Risk",
+   "published": "2026-12-04T21:17:23Z",
+   "why": "Washington and its allies should base their future European security strategy on Ukraine’s status as an emerging middle power and reject Russian attempts to..."
+  },
   {
    "title": "China tested a space-based interceptor: Report",
    "url": "https://breakingdefense.com/2026/12/china-tested-a-space-based-interceptor-report/",
@@ -21,20 +29,12 @@
    "why": "European diplomats berated Moscow over the Ukraine war during a major security conference."
   },
   {
-   "title": "Putin turns to terror tactics as Russia’s invasion falters on the battlefield",
-   "url": "https://www.atlanticcouncil.org/blogs/ukrainealert/putin-turns-to-terror-tactics-as-russias-invasion-falters-on-the-battlefield/",
-   "source": "Atlantic Council",
-   "category": "Geopolitics and Global Risk",
-   "published": "2026-12-03T21:58:02Z",
-   "why": "The first days of the winter season have witnessed a sudden surge in Russian drone and missile strikes on civilian targets across Ukraine as Putin turns to..."
-  },
-  {
-   "title": "Five ways European defense has changed since Russia’s invasion of Ukraine",
-   "url": "https://www.atlanticcouncil.org/dispatches/five-ways-european-defense-has-changed-since-russias-invasion-of-ukraine/",
-   "source": "Atlantic Council",
-   "category": "Geopolitics and Global Risk",
-   "published": "2026-12-03T20:18:54Z",
-   "why": "The NATO foreign ministers meeting offered a measure of which taboos in Europe’s policy toward Russian aggression have eased and which have held firm."
+   "title": "Thune: Funding deal needs to be finalized this weekend",
+   "url": "https://www.politico.com/live-updates/2026/12/03/congress/thune-funding-deal-weekend-01191977",
+   "source": "Politico Congress",
+   "category": "Congress and Legislation",
+   "published": "2026-12-03T19:10:06Z",
+   "why": "The Senate majority leader called a potential Pentagon compromise a \"work in progress.\""
   },
   {
    "title": "Most of You Are Wrong: Bureaucracy Will Win Us the Next Drone War. Seriously.",
