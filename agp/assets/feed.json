@@ -1,9 +1,17 @@
 {
- "updatedAt": "2026-12-04T11:00:06.852472Z",
+ "updatedAt": "2026-12-04T20:41:46.670680Z",
  "live": true,
  "generator": "build_feed.py",
  "windowDays": 7,
  "stories": [
+  {
+   "title": "China tested a space-based interceptor: Report",
+   "url": "https://breakingdefense.com/2026/12/china-tested-a-space-based-interceptor-report/",
+   "source": "Breaking Defense",
+   "category": "Geopolitics and Global Risk",
+   "published": "2026-12-04T20:06:30Z",
+   "why": "A Pentagon spokesperson confirmed the DoD is “aware” of a space weapons test by China, but would provide no other details."
+  },
   {
    "title": "Russian Strike on Kyiv Damages German Embassy",
    "url": "https://foreignpolicy.com/2026/12/03/russia-germany-drone-strike-embassy-jensen-huang-testifies-senate-nvidia/",
@@ -21,12 +29,12 @@
    "why": "The first days of the winter season have witnessed a sudden surge in Russian drone and missile strikes on civilian targets across Ukraine as Putin turns to..."
   },
   {
-   "title": "Thune: Funding deal needs to be finalized this weekend",
-   "url": "https://www.politico.com/live-updates/2026/12/03/congress/thune-funding-deal-weekend-01191977",
-   "source": "Politico Congress",
-   "category": "Congress and Legislation",
-   "published": "2026-12-03T19:10:06Z",
-   "why": "The Senate majority leader called a potential Pentagon compromise a \"work in progress.\""
+   "title": "Five ways European defense has changed since Russia’s invasion of Ukraine",
+   "url": "https://www.atlanticcouncil.org/dispatches/five-ways-european-defense-has-changed-since-russias-invasion-of-ukraine/",
+   "source": "Atlantic Council",
+   "category": "Geopolitics and Global Risk",
+   "published": "2026-12-03T20:18:54Z",
+   "why": "The NATO foreign ministers meeting offered a measure of which taboos in Europe’s policy toward Russian aggression have eased and which have held firm."
   },
   {
    "title": "Most of You Are Wrong: Bureaucracy Will Win Us the Next Drone War. Seriously.",
@@ -35,14 +43,6 @@
    "category": "Defense and National Security",
    "published": "2026-12-03T09:00:29Z",
    "why": "When people think about the state of U.S."
-  },
-  {
-   "title": "The risks of US dependence on Nvidia—and how to manage them",
-   "url": "https://www.atlanticcouncil.org/blogs/econographics/the-risks-of-us-dependence-on-nvidia-and-how-to-manage-them/",
-   "source": "Atlantic Council",
-   "category": "Cyber and Technology Risk",
-   "published": "2026-12-02T18:17:47Z",
-   "why": "Jensen Huang’s return to Nvidia has exposed US dependence on a single chipmaker—and on Taiwan."
   },
   {
    "title": "NATO cyberdefense spending rises 10X as AI threats grow, official says",
