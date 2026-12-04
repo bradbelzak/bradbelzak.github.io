@@ -1,16 +1,32 @@
 {
- "updatedAt": "2026-12-03T21:28:30.574827Z",
+ "updatedAt": "2026-12-04T11:00:06.852472Z",
  "live": true,
  "generator": "build_feed.py",
  "windowDays": 7,
  "stories": [
   {
-   "title": "Five ways European defense has changed since Russia’s invasion of Ukraine",
-   "url": "https://www.atlanticcouncil.org/dispatches/five-ways-european-defense-has-changed-since-russias-invasion-of-ukraine/",
+   "title": "Russian Strike on Kyiv Damages German Embassy",
+   "url": "https://foreignpolicy.com/2026/12/03/russia-germany-drone-strike-embassy-jensen-huang-testifies-senate-nvidia/",
+   "source": "Foreign Policy",
+   "category": "Geopolitics and Global Risk",
+   "published": "2026-12-03T22:08:05Z",
+   "why": "European diplomats berated Moscow over the Ukraine war during a major security conference."
+  },
+  {
+   "title": "Putin turns to terror tactics as Russia’s invasion falters on the battlefield",
+   "url": "https://www.atlanticcouncil.org/blogs/ukrainealert/putin-turns-to-terror-tactics-as-russias-invasion-falters-on-the-battlefield/",
    "source": "Atlantic Council",
    "category": "Geopolitics and Global Risk",
-   "published": "2026-12-03T20:18:54Z",
-   "why": "The NATO foreign ministers meeting offered a measure of which taboos in Europe’s policy toward Russian aggression have eased and which have held firm."
+   "published": "2026-12-03T21:58:02Z",
+   "why": "The first days of the winter season have witnessed a sudden surge in Russian drone and missile strikes on civilian targets across Ukraine as Putin turns to..."
+  },
+  {
+   "title": "Thune: Funding deal needs to be finalized this weekend",
+   "url": "https://www.politico.com/live-updates/2026/12/03/congress/thune-funding-deal-weekend-01191977",
+   "source": "Politico Congress",
+   "category": "Congress and Legislation",
+   "published": "2026-12-03T19:10:06Z",
+   "why": "The Senate majority leader called a potential Pentagon compromise a \"work in progress.\""
   },
   {
    "title": "Most of You Are Wrong: Bureaucracy Will Win Us the Next Drone War. Seriously.",
@@ -19,14 +35,6 @@
    "category": "Defense and National Security",
    "published": "2026-12-03T09:00:29Z",
    "why": "When people think about the state of U.S."
-  },
-  {
-   "title": "The Iran War Is Weakening Trump’s Top Allies",
-   "url": "https://foreignpolicy.com/2026/12/02/latin-america-right-wing-iran-war-economics-diesel-trump/",
-   "source": "Foreign Policy",
-   "category": "Geopolitics and Global Risk",
-   "published": "2026-12-02T18:18:16Z",
-   "why": "Diesel-dependent economies in Latin America are in serious trouble."
   },
   {
    "title": "The risks of US dependence on Nvidia—and how to manage them",
@@ -43,14 +51,6 @@
    "category": "Cyber and Technology Risk",
    "published": "2026-12-02T17:00:00Z",
    "why": "AI was used in recent penetrations of U.S., Canadian systems—and is being used by alliance defenders to find weaknesses in their own systems."
-  },
-  {
-   "title": "GAO nominee in jeopardy as Ueland pulled from floor package",
-   "url": "https://rollcall.com/2026/12/02/gao-nominee-in-jeopardy-as-ueland-pulled-from-floor-package",
-   "source": "Roll Call",
-   "category": "Congress and Legislation",
-   "published": "2026-12-02T12:01:04Z",
-   "why": "Path to confirmation unclear for Trump budget official and longtime Senate aide"
   },
   {
    "title": "Presidential Determination on Eligibility of the Syrian Arab Republic To Receive Defense Articles and Defense Services Under the Foreign Assistance Act of 1961 and the Arms Export Control Act",
