@@ -1,9 +1,17 @@
 {
- "updatedAt": "2026-12-08T23:28:21.116001Z",
+ "updatedAt": "2026-12-09T02:30:19.724553Z",
  "live": true,
  "generator": "build_feed.py",
  "windowDays": 7,
  "stories": [
+  {
+   "title": "Defense bill includes crackdown on Nvidia, other chip sales to China",
+   "url": "https://www.politico.com/live-updates/2026/12/08/congress/defense-bill-cracks-down-ai-chip-sales-china-01200333",
+   "source": "Politico Congress",
+   "category": "Congress and Legislation",
+   "published": "2026-12-09T01:41:48Z",
+   "why": "The release of the final text Tuesday follows weeks of revelations about the failure of the U.S."
+  },
   {
    "title": "State Department probes breach of global payments system",
    "url": "https://federalnewsnetwork.com/cybersecurity/2026/12/state-department-probes-breach-of-global-payments-system/",
@@ -19,14 +27,6 @@
    "category": "Congress and Legislation",
    "published": "2026-12-08T21:07:19Z",
    "why": "House and Senate lawmakers have not yet come together on a plan to end government shutdown before Friday, but Democrats are pressing to block further funding..."
-  },
-  {
-   "title": "Republicans pursue different paths to avoid a government shutdown, complicating prospects",
-   "url": "https://federalnewsnetwork.com/congress/2026/12/republicans-pursue-different-paths-to-avoid-a-government-shutdown-complicating-prospects/",
-   "source": "Federal News Network",
-   "category": "Congress and Legislation",
-   "published": "2026-12-08T20:41:47Z",
-   "why": "Republicans in the House and Senate are charting separate paths for funding the federal government."
   },
   {
    "title": "House appropriators propose funding stopgap with $2B boost for DoD cyber, AI",
