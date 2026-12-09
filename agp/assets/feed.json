@@ -1,16 +1,16 @@
 {
- "updatedAt": "2026-12-09T02:30:19.724553Z",
+ "updatedAt": "2026-12-09T06:39:42.903251Z",
  "live": true,
  "generator": "build_feed.py",
  "windowDays": 7,
  "stories": [
   {
-   "title": "Defense bill includes crackdown on Nvidia, other chip sales to China",
+   "title": "Defense bills includes crackdown on Nvidia, other chip sales to China",
    "url": "https://www.politico.com/live-updates/2026/12/08/congress/defense-bill-cracks-down-ai-chip-sales-china-01200333",
    "source": "Politico Congress",
-   "category": "Congress and Legislation",
+   "category": "Geopolitics and Global Risk",
    "published": "2026-12-09T01:41:48Z",
-   "why": "The release of the final text Tuesday follows weeks of revelations about the failure of the U.S."
+   "why": "The release of text from the House and Senate follows weeks of revelations about the failure of the U.S."
   },
   {
    "title": "State Department probes breach of global payments system",
