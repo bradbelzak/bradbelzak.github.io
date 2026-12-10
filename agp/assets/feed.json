@@ -1,24 +1,40 @@
 {
- "updatedAt": "2026-12-09T06:39:42.903251Z",
+ "updatedAt": "2026-12-10T02:52:38.126443Z",
  "live": true,
  "generator": "build_feed.py",
  "windowDays": 7,
  "stories": [
   {
-   "title": "Defense bills includes crackdown on Nvidia, other chip sales to China",
-   "url": "https://www.politico.com/live-updates/2026/12/08/congress/defense-bill-cracks-down-ai-chip-sales-china-01200333",
+   "title": "Thune readies vote on House funding patch amid Iran stalemate",
+   "url": "https://www.politico.com/news/2026/12/09/shutdown-senate-iran-stalemate-01203676",
    "source": "Politico Congress",
    "category": "Geopolitics and Global Risk",
-   "published": "2026-12-09T01:41:48Z",
-   "why": "The release of text from the House and Senate follows weeks of revelations about the failure of the U.S."
+   "published": "2026-12-10T00:48:06Z",
+   "why": "Senate GOP leadership is paving the way for passage of a House-passed stopgap to avoid a government shutdown."
   },
   {
-   "title": "State Department probes breach of global payments system",
-   "url": "https://federalnewsnetwork.com/cybersecurity/2026/12/state-department-probes-breach-of-global-payments-system/",
-   "source": "Federal News Network",
-   "category": "Cyber and Technology Risk",
-   "published": "2026-12-08T23:07:51Z",
-   "why": "The State Department is using a workaround while it remediates a breach of the system."
+   "title": "Advocates press Congress to include Stop CSAM Act in defense bill",
+   "url": "https://cyberscoop.com/stop-csam-act-ndaa-encryption-section-230-hawley-durbin/",
+   "source": "CyberScoop",
+   "category": "Congress and Legislation",
+   "published": "2026-12-09T22:19:22Z",
+   "why": "The bill would allow lawsuits against other social media sites when users post or share child sexual assault material."
+  },
+  {
+   "title": "House passes funding stopgap, while Senate defers vote on its CR version",
+   "url": "https://breakingdefense.com/2026/12/house-passes-funding-stopgap-while-senate-defers-vote-on-its-cr-version/",
+   "source": "Breaking Defense",
+   "category": "Congress and Legislation",
+   "published": "2026-12-09T20:17:02Z",
+   "why": "Congress has a Dec."
+  },
+  {
+   "title": "Congress is putting Iran war and counter-cartel oversight, and more, into law",
+   "url": "https://www.defenseone.com/threats/2026/12/congress-hegseth-iran-oversight/417661/",
+   "source": "Defense One",
+   "category": "Congress and Legislation",
+   "published": "2026-12-09T18:54:29Z",
+   "why": "All the ways the latest NDAA draft attempts to rein in Defense Secretary Pete Hegseth."
   },
   {
    "title": "Federal workers face risk of government shutdown as funding plans diverge",
@@ -29,28 +45,12 @@
    "why": "House and Senate lawmakers have not yet come together on a plan to end government shutdown before Friday, but Democrats are pressing to block further funding..."
   },
   {
-   "title": "House appropriators propose funding stopgap with $2B boost for DoD cyber, AI",
-   "url": "https://breakingdefense.com/2026/12/house-appropriators-propose-funding-stopgap-with-2b-boost-for-dod-cyber-ai/",
-   "source": "Breaking Defense",
-   "category": "Cyber and Technology Risk",
-   "published": "2026-12-08T19:56:20Z",
-   "why": "Congress has a Dec."
-  },
-  {
    "title": "EU votes Wednesday on sanctions against Iran over French fridge hacks",
    "url": "https://cyberscoop.com/eu-cyber-sanctions-iran-irgc-french-supermarket-refrigeration-hacks/",
    "source": "CyberScoop",
    "category": "Trade, Tariffs and Sanctions",
    "published": "2026-12-08T19:31:33Z",
    "why": "The sanctions are likely to include travel restrictions and asset freezes on three Iranian members of the Islamic Revolutionary Guard Corps identified in a..."
-  },
-  {
-   "title": "Without FY27 funding for AI infrastructure and autonomy, Pentagon CTO says he will ‘be bummed’",
-   "url": "https://breakingdefense.com/2026/12/without-fy27-funding-for-ai-infrastructure-and-autonomy-pentagon-cto-says-he-will-be-bummed/",
-   "source": "Breaking Defense",
-   "category": "Defense and National Security",
-   "published": "2026-12-08T18:55:00Z",
-   "why": "Emil Michael identified AI computing infrastructure and autonomous warfare capabilities as two of his top priorities for the department, both of which are..."
   },
   {
    "title": "The Arsenal of Democracy Needs the Credit Market",
