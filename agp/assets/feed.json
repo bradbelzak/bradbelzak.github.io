@@ -1,9 +1,25 @@
 {
- "updatedAt": "2026-12-10T02:52:38.126443Z",
+ "updatedAt": "2026-12-10T10:19:36.346365Z",
  "live": true,
  "generator": "build_feed.py",
  "windowDays": 7,
  "stories": [
+  {
+   "title": "Capitol agenda: GOP infighting jams the year-end agenda",
+   "url": "https://www.politico.com/live-updates/2026/12/10/congress/gop-infighting-jams-year-end-agenda-01204039",
+   "source": "Politico Congress",
+   "category": "Congress and Legislation",
+   "published": "2026-12-10T09:44:00Z",
+   "why": "Senate Majority Leader John Thune teed up a stopgap vote after House GOP leaders effectively jammed his chamber into accepting their narrower funding patch or..."
+  },
+  {
+   "title": "Shutdown risk ebbs as Senate turns to House-passed funding bill",
+   "url": "https://rollcall.com/2026/12/10/shutdown-risk-ebbs-as-senate-turns-to-house-passed-funding-bill",
+   "source": "Roll Call",
+   "category": "Congress and Legislation",
+   "published": "2026-12-10T04:24:22Z",
+   "why": "Pivot comes after effort to advance Senate megabill falls short"
+  },
   {
    "title": "Thune readies vote on House funding patch amid Iran stalemate",
    "url": "https://www.politico.com/news/2026/12/09/shutdown-senate-iran-stalemate-01203676",
@@ -19,14 +35,6 @@
    "category": "Congress and Legislation",
    "published": "2026-12-09T22:19:22Z",
    "why": "The bill would allow lawsuits against other social media sites when users post or share child sexual assault material."
-  },
-  {
-   "title": "House passes funding stopgap, while Senate defers vote on its CR version",
-   "url": "https://breakingdefense.com/2026/12/house-passes-funding-stopgap-while-senate-defers-vote-on-its-cr-version/",
-   "source": "Breaking Defense",
-   "category": "Congress and Legislation",
-   "published": "2026-12-09T20:17:02Z",
-   "why": "Congress has a Dec."
   },
   {
    "title": "Congress is putting Iran war and counter-cartel oversight, and more, into law",
@@ -59,14 +67,6 @@
    "category": "Congress and Legislation",
    "published": "2026-12-08T09:00:42Z",
    "why": "In the first months of the Iran War, the United States used up at least half of its missile defense interceptors."
-  },
-  {
-   "title": "Most of You Are Wrong: Bureaucracy Will Win Us the Next Drone War. Seriously.",
-   "url": "https://warontherocks.com/cogs-of-war/most-of-you-are-wrong-bureaucracy-will-win-us-the-next-drone-war-seriously/",
-   "source": "War on the Rocks",
-   "category": "Defense and National Security",
-   "published": "2026-12-03T09:00:29Z",
-   "why": "When people think about the state of U.S."
   }
  ]
 }
