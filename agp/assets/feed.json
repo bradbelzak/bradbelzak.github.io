@@ -1,24 +1,40 @@
 {
- "updatedAt": "2026-12-10T10:19:36.346365Z",
+ "updatedAt": "2026-12-11T05:45:53.572722Z",
  "live": true,
  "generator": "build_feed.py",
  "windowDays": 7,
  "stories": [
   {
-   "title": "Capitol agenda: GOP infighting jams the year-end agenda",
-   "url": "https://www.politico.com/live-updates/2026/12/10/congress/gop-infighting-jams-year-end-agenda-01204039",
+   "title": "House lawmakers again vote to curb Iran war",
+   "url": "https://www.politico.com/live-updates/2026/12/10/congress/house-lawmakers-again-vote-to-curb-iran-war-01205781",
    "source": "Politico Congress",
    "category": "Congress and Legislation",
-   "published": "2026-12-10T09:44:00Z",
-   "why": "Senate Majority Leader John Thune teed up a stopgap vote after House GOP leaders effectively jammed his chamber into accepting their narrower funding patch or..."
+   "published": "2026-12-10T23:41:11Z",
+   "why": "Four Republicans joined Democrats in the largely symbolic vote to voice their displeasure with the administration’s handling of the nine-month-old war."
   },
   {
-   "title": "Shutdown risk ebbs as Senate turns to House-passed funding bill",
-   "url": "https://rollcall.com/2026/12/10/shutdown-risk-ebbs-as-senate-turns-to-house-passed-funding-bill",
-   "source": "Roll Call",
+   "title": "Labor IG tapped to lead housing watchdog amid questions about oversight independence",
+   "url": "https://www.govexec.com/oversight/2026/12/labor-ig-tapped-lead-housing-watchdog-amid-questions-about-oversight-independence/417716/",
+   "source": "Government Executive",
+   "category": "White House and Agencies",
+   "published": "2026-12-10T21:02:59Z",
+   "why": "Along with changing its leadership, the Trump administration has recently cut the budget of the inspector general for the Federal Housing Finance Agency."
+  },
+  {
+   "title": "GAO finds shutdown of U.S. Agency for Global Media violated laws",
+   "url": "https://federalnewsnetwork.com/federal-newscast/2026/12/gao-finds-shutdown-of-u-s-agency-for-global-media-violated-laws/",
+   "source": "Federal News Network",
    "category": "Congress and Legislation",
-   "published": "2026-12-10T04:24:22Z",
-   "why": "Pivot comes after effort to advance Senate megabill falls short"
+   "published": "2026-12-10T20:11:01Z",
+   "why": "GAO found the administration violated the Antideficiency Act by using its funds to conduct these activities without telling Congress first."
+  },
+  {
+   "title": "To End the Iran War, Congress Needs to Cut Funding for Trump’s Blockade",
+   "url": "https://foreignpolicy.com/2026/12/10/iran-war-congress-trump-blockade/",
+   "source": "Foreign Policy",
+   "category": "Congress and Legislation",
+   "published": "2026-12-10T19:21:22Z",
+   "why": "An imperfect peace is better than the risk of near-certain escalation."
   },
   {
    "title": "Thune readies vote on House funding patch amid Iran stalemate",
@@ -29,20 +45,12 @@
    "why": "Senate GOP leadership is paving the way for passage of a House-passed stopgap to avoid a government shutdown."
   },
   {
-   "title": "Advocates press Congress to include Stop CSAM Act in defense bill",
-   "url": "https://cyberscoop.com/stop-csam-act-ndaa-encryption-section-230-hawley-durbin/",
-   "source": "CyberScoop",
-   "category": "Congress and Legislation",
-   "published": "2026-12-09T22:19:22Z",
-   "why": "The bill would allow lawsuits against other social media sites when users post or share child sexual assault material."
-  },
-  {
-   "title": "Congress is putting Iran war and counter-cartel oversight, and more, into law",
+   "title": "All the ways the latest NDAA draft attempts to rein in Hegseth",
    "url": "https://www.defenseone.com/threats/2026/12/congress-hegseth-iran-oversight/417661/",
    "source": "Defense One",
    "category": "Congress and Legislation",
    "published": "2026-12-09T18:54:29Z",
-   "why": "All the ways the latest NDAA draft attempts to rein in Defense Secretary Pete Hegseth."
+   "why": "Congress is putting Iran war and counter-cartel oversight, and more, into law."
   },
   {
    "title": "Federal workers face risk of government shutdown as funding plans diverge",
@@ -51,14 +59,6 @@
    "category": "Congress and Legislation",
    "published": "2026-12-08T21:07:19Z",
    "why": "House and Senate lawmakers have not yet come together on a plan to end government shutdown before Friday, but Democrats are pressing to block further funding..."
-  },
-  {
-   "title": "EU votes Wednesday on sanctions against Iran over French fridge hacks",
-   "url": "https://cyberscoop.com/eu-cyber-sanctions-iran-irgc-french-supermarket-refrigeration-hacks/",
-   "source": "CyberScoop",
-   "category": "Trade, Tariffs and Sanctions",
-   "published": "2026-12-08T19:31:33Z",
-   "why": "The sanctions are likely to include travel restrictions and asset freezes on three Iranian members of the Islamic Revolutionary Guard Corps identified in a..."
   },
   {
    "title": "The Arsenal of Democracy Needs the Credit Market",
