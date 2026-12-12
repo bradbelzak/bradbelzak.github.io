@@ -1,9 +1,41 @@
 {
- "updatedAt": "2026-12-11T05:45:53.572722Z",
+ "updatedAt": "2026-12-12T05:45:17.265148Z",
  "live": true,
  "generator": "build_feed.py",
  "windowDays": 7,
  "stories": [
+  {
+   "title": "Senate averts shutdown, passes funding stopgap with money for DoD AI, shipbuilding",
+   "url": "https://breakingdefense.com/2026/12/senate-averts-shutdown-passes-funding-stopgap-with-money-for-dod-ai-shipbuilding/",
+   "source": "Breaking Defense",
+   "category": "Congress and Legislation",
+   "published": "2026-12-12T02:01:21Z",
+   "why": "The vote capped off a dramatic week on Capitol Hill, where a government shutdown seemed unavoidable until Thursday, when Senate Majority Leader John Thune..."
+  },
+  {
+   "title": "Why Democrats chose to duck a shutdown fight over Iran — for now",
+   "url": "https://www.politico.com/news/2026/12/11/democrats-iran-shutdown-fight-01207596",
+   "source": "Politico Congress",
+   "category": "Congress and Legislation",
+   "published": "2026-12-11T22:05:10Z",
+   "why": "The annual defense authorization and a March funding deadline are emerging as the next moments for confrontation with President Donald Trump."
+  },
+  {
+   "title": "Funding extension clears Senate, avoiding risk of shutdown",
+   "url": "https://rollcall.com/2026/12/11/funding-extension-clears-senate-avoiding-risk-of-shutdown",
+   "source": "Roll Call",
+   "category": "Congress and Legislation",
+   "published": "2026-12-11T21:08:19Z",
+   "why": "Iran war funding restrictions, Pentagon cash infusion and hemp provision not included"
+  },
+  {
+   "title": "Government shutdown averted after Senate passes stopgap funding bill",
+   "url": "https://www.govexec.com/management/2026/12/stopgap-funding-bill-avert-government-shutdown-clears-early-senate-vote/417736/",
+   "source": "Government Executive",
+   "category": "Congress and Legislation",
+   "published": "2026-12-11T18:24:22Z",
+   "why": "A last-minute government funding deal clears Congress, but several consequential fights over federal workforce policy are still ahead."
+  },
   {
    "title": "House lawmakers again vote to curb Iran war",
    "url": "https://www.politico.com/live-updates/2026/12/10/congress/house-lawmakers-again-vote-to-curb-iran-war-01205781",
@@ -21,44 +53,12 @@
    "why": "Along with changing its leadership, the Trump administration has recently cut the budget of the inspector general for the Federal Housing Finance Agency."
   },
   {
-   "title": "GAO finds shutdown of U.S. Agency for Global Media violated laws",
-   "url": "https://federalnewsnetwork.com/federal-newscast/2026/12/gao-finds-shutdown-of-u-s-agency-for-global-media-violated-laws/",
-   "source": "Federal News Network",
-   "category": "Congress and Legislation",
-   "published": "2026-12-10T20:11:01Z",
-   "why": "GAO found the administration violated the Antideficiency Act by using its funds to conduct these activities without telling Congress first."
-  },
-  {
-   "title": "To End the Iran War, Congress Needs to Cut Funding for Trump’s Blockade",
-   "url": "https://foreignpolicy.com/2026/12/10/iran-war-congress-trump-blockade/",
-   "source": "Foreign Policy",
-   "category": "Congress and Legislation",
-   "published": "2026-12-10T19:21:22Z",
-   "why": "An imperfect peace is better than the risk of near-certain escalation."
-  },
-  {
-   "title": "Thune readies vote on House funding patch amid Iran stalemate",
-   "url": "https://www.politico.com/news/2026/12/09/shutdown-senate-iran-stalemate-01203676",
-   "source": "Politico Congress",
-   "category": "Geopolitics and Global Risk",
-   "published": "2026-12-10T00:48:06Z",
-   "why": "Senate GOP leadership is paving the way for passage of a House-passed stopgap to avoid a government shutdown."
-  },
-  {
    "title": "All the ways the latest NDAA draft attempts to rein in Hegseth",
    "url": "https://www.defenseone.com/threats/2026/12/congress-hegseth-iran-oversight/417661/",
    "source": "Defense One",
    "category": "Congress and Legislation",
    "published": "2026-12-09T18:54:29Z",
    "why": "Congress is putting Iran war and counter-cartel oversight, and more, into law."
-  },
-  {
-   "title": "Federal workers face risk of government shutdown as funding plans diverge",
-   "url": "https://www.govexec.com/management/2026/12/federal-workers-face-risk-government-shutdown-funding-plans-diverge/417635/",
-   "source": "Government Executive",
-   "category": "Congress and Legislation",
-   "published": "2026-12-08T21:07:19Z",
-   "why": "House and Senate lawmakers have not yet come together on a plan to end government shutdown before Friday, but Democrats are pressing to block further funding..."
   },
   {
    "title": "The Arsenal of Democracy Needs the Credit Market",
