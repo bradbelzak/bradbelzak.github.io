@@ -1,9 +1,17 @@
 {
- "updatedAt": "2026-12-12T05:45:17.265148Z",
+ "updatedAt": "2026-12-13T05:35:23.922024Z",
  "live": true,
  "generator": "build_feed.py",
  "windowDays": 7,
  "stories": [
+  {
+   "title": "Senate passes stopgap bill to keep government open, sends to Trump’s desk for signature",
+   "url": "https://federalnewsnetwork.com/government-shutdown/2026/12/senators-are-on-the-clock-as-they-try-to-avert-a-possible-government-shutdown-2/",
+   "source": "Federal News Network",
+   "category": "Congress and Legislation",
+   "published": "2026-12-12T02:55:43Z",
+   "why": "The Senate has passed stopgap legislation to keep the government open, averting a shutdown just hours before a midnight deadline."
+  },
   {
    "title": "Senate averts shutdown, passes funding stopgap with money for DoD AI, shipbuilding",
    "url": "https://breakingdefense.com/2026/12/senate-averts-shutdown-passes-funding-stopgap-with-money-for-dod-ai-shipbuilding/",
@@ -21,7 +29,7 @@
    "why": "The annual defense authorization and a March funding deadline are emerging as the next moments for confrontation with President Donald Trump."
   },
   {
-   "title": "Funding extension clears Senate, avoiding risk of shutdown",
+   "title": "Trump signs funding extension, averts government shutdown",
    "url": "https://rollcall.com/2026/12/11/funding-extension-clears-senate-avoiding-risk-of-shutdown",
    "source": "Roll Call",
    "category": "Congress and Legislation",
@@ -35,14 +43,6 @@
    "category": "Congress and Legislation",
    "published": "2026-12-11T18:24:22Z",
    "why": "A last-minute government funding deal clears Congress, but several consequential fights over federal workforce policy are still ahead."
-  },
-  {
-   "title": "House lawmakers again vote to curb Iran war",
-   "url": "https://www.politico.com/live-updates/2026/12/10/congress/house-lawmakers-again-vote-to-curb-iran-war-01205781",
-   "source": "Politico Congress",
-   "category": "Congress and Legislation",
-   "published": "2026-12-10T23:41:11Z",
-   "why": "Four Republicans joined Democrats in the largely symbolic vote to voice their displeasure with the administration’s handling of the nine-month-old war."
   },
   {
    "title": "Labor IG tapped to lead housing watchdog amid questions about oversight independence",
