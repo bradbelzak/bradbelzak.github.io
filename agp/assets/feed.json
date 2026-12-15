@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-15T09:58:37.902340Z",
+ "updatedAt": "2026-12-15T15:59:20.847916Z",
  "live": true,
  "generator": "build_feed.py",
  "windowDays": 7,
@@ -37,22 +37,6 @@
    "why": "These ten actions would be mutually reinforcing in a way that builds pressure on the White House while also opening up diplomatic space for a negotiated end to..."
   },
   {
-   "title": "Chasing a Deal on the Russia-Ukraine War",
-   "url": "https://www.justsecurity.org/178444/chasing-deal-russia-ukraine-war/?utm_source=rss&utm_medium=rss&utm_campaign=chasing-deal-russia-ukraine-war",
-   "source": "Just Security",
-   "category": "Geopolitics and Global Risk",
-   "published": "2026-12-14T13:49:18Z",
-   "why": "The U.S."
-  },
-  {
-   "title": "Senate averts shutdown, passes funding stopgap with money for DoD AI, shipbuilding",
-   "url": "https://breakingdefense.com/2026/12/senate-averts-shutdown-passes-funding-stopgap-with-money-for-dod-ai-shipbuilding/",
-   "source": "Breaking Defense",
-   "category": "Congress and Legislation",
-   "published": "2026-12-12T02:01:21Z",
-   "why": "The vote capped off a dramatic week on Capitol Hill, where a government shutdown seemed unavoidable until Thursday, when Senate Majority Leader John Thune..."
-  },
-  {
    "title": "Trump signs funding extension, averts government shutdown",
    "url": "https://rollcall.com/2026/12/11/funding-extension-clears-senate-avoiding-risk-of-shutdown",
    "source": "Roll Call",
@@ -67,6 +51,22 @@
    "category": "Congress and Legislation",
    "published": "2026-12-11T18:24:22Z",
    "why": "A last-minute government funding deal clears Congress, but several consequential fights over federal workforce policy are still ahead."
+  },
+  {
+   "title": "Firepower, Signature, Endurance: Primary Factors in Naval Platform Design",
+   "url": "https://warontherocks.com/firepower-signature-endurance-primary-factors-in-naval-platform-design/",
+   "source": "War on the Rocks",
+   "category": "Geopolitics and Global Risk",
+   "published": "2026-12-11T08:30:45Z",
+   "why": "American command of the sea has degraded to its lowest point in 80 years."
+  },
+  {
+   "title": "Defense One Futures, Ep. 2: ‘Robot War, Part II’",
+   "url": "https://www.defenseone.com/technology/2026/12/robot-wars-part-ii-defense-one-futures-ep-2/417690/",
+   "source": "Defense One",
+   "category": "Defense and National Security",
+   "published": "2026-12-10T17:38:14Z",
+   "why": "Ukraine and NATO are accelerating efforts to adapt to the complexities of Russian robotic warfare."
   }
  ]
 }
