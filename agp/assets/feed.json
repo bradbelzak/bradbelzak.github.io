@@ -1,16 +1,48 @@
 {
- "updatedAt": "2026-12-13T05:35:23.922024Z",
+ "updatedAt": "2026-12-15T09:58:37.902340Z",
  "live": true,
  "generator": "build_feed.py",
  "windowDays": 7,
  "stories": [
   {
-   "title": "Senate passes stopgap bill to keep government open, sends to Trump’s desk for signature",
-   "url": "https://federalnewsnetwork.com/government-shutdown/2026/12/senators-are-on-the-clock-as-they-try-to-avert-a-possible-government-shutdown-2/",
-   "source": "Federal News Network",
+   "title": "‘We’re ready to go’: Frank Pallone’s plan to charge ahead on AI, health care and more",
+   "url": "https://www.politico.com/news/2026/12/15/frank-pallone-energy-commerce-interview-01210876",
+   "source": "Politico Congress",
    "category": "Congress and Legislation",
-   "published": "2026-12-12T02:55:43Z",
-   "why": "The Senate has passed stopgap legislation to keep the government open, averting a shutdown just hours before a midnight deadline."
+   "published": "2026-12-15T09:45:00Z",
+   "why": "The incoming chair of the House Energy and Commerce Committee wants to pair legislation with oversight of the Trump administration."
+  },
+  {
+   "title": "Warren requests export control info ahead of Lutnick hearing",
+   "url": "https://www.politico.com/live-updates/2026/12/14/congress/warren-requests-export-control-info-ahead-of-lutnick-hearing-01209851",
+   "source": "Politico Congress",
+   "category": "Trade, Tariffs and Sanctions",
+   "published": "2026-12-14T19:14:08Z",
+   "why": "Sen."
+  },
+  {
+   "title": "Iran war spending standoff",
+   "url": "https://rollcall.com/2026/12/14/iran-war-spending-standoff",
+   "source": "Roll Call",
+   "category": "Geopolitics and Global Risk",
+   "published": "2026-12-14T16:57:23Z",
+   "why": "The fate of the annual defense authorization bill could hinge on resolving a partisan standoff over a Democratic push to cut off Iran war funding."
+  },
+  {
+   "title": "Beyond the Purse: How Congress Can Restrain Trump’s War with Iran",
+   "url": "https://www.justsecurity.org/177239/how-congress-end-trump-war-iran/?utm_source=rss&utm_medium=rss&utm_campaign=how-congress-end-trump-war-iran",
+   "source": "Just Security",
+   "category": "Congress and Legislation",
+   "published": "2026-12-14T14:21:56Z",
+   "why": "These ten actions would be mutually reinforcing in a way that builds pressure on the White House while also opening up diplomatic space for a negotiated end to..."
+  },
+  {
+   "title": "Chasing a Deal on the Russia-Ukraine War",
+   "url": "https://www.justsecurity.org/178444/chasing-deal-russia-ukraine-war/?utm_source=rss&utm_medium=rss&utm_campaign=chasing-deal-russia-ukraine-war",
+   "source": "Just Security",
+   "category": "Geopolitics and Global Risk",
+   "published": "2026-12-14T13:49:18Z",
+   "why": "The U.S."
   },
   {
    "title": "Senate averts shutdown, passes funding stopgap with money for DoD AI, shipbuilding",
@@ -19,14 +51,6 @@
    "category": "Congress and Legislation",
    "published": "2026-12-12T02:01:21Z",
    "why": "The vote capped off a dramatic week on Capitol Hill, where a government shutdown seemed unavoidable until Thursday, when Senate Majority Leader John Thune..."
-  },
-  {
-   "title": "Why Democrats chose to duck a shutdown fight over Iran — for now",
-   "url": "https://www.politico.com/news/2026/12/11/democrats-iran-shutdown-fight-01207596",
-   "source": "Politico Congress",
-   "category": "Congress and Legislation",
-   "published": "2026-12-11T22:05:10Z",
-   "why": "The annual defense authorization and a March funding deadline are emerging as the next moments for confrontation with President Donald Trump."
   },
   {
    "title": "Trump signs funding extension, averts government shutdown",
@@ -43,30 +67,6 @@
    "category": "Congress and Legislation",
    "published": "2026-12-11T18:24:22Z",
    "why": "A last-minute government funding deal clears Congress, but several consequential fights over federal workforce policy are still ahead."
-  },
-  {
-   "title": "Labor IG tapped to lead housing watchdog amid questions about oversight independence",
-   "url": "https://www.govexec.com/oversight/2026/12/labor-ig-tapped-lead-housing-watchdog-amid-questions-about-oversight-independence/417716/",
-   "source": "Government Executive",
-   "category": "White House and Agencies",
-   "published": "2026-12-10T21:02:59Z",
-   "why": "Along with changing its leadership, the Trump administration has recently cut the budget of the inspector general for the Federal Housing Finance Agency."
-  },
-  {
-   "title": "All the ways the latest NDAA draft attempts to rein in Hegseth",
-   "url": "https://www.defenseone.com/threats/2026/12/congress-hegseth-iran-oversight/417661/",
-   "source": "Defense One",
-   "category": "Congress and Legislation",
-   "published": "2026-12-09T18:54:29Z",
-   "why": "Congress is putting Iran war and counter-cartel oversight, and more, into law."
-  },
-  {
-   "title": "The Arsenal of Democracy Needs the Credit Market",
-   "url": "https://warontherocks.com/cogs-of-war/the-arsenal-of-democracy-needs-the-credit-market/",
-   "source": "War on the Rocks",
-   "category": "Congress and Legislation",
-   "published": "2026-12-08T09:00:42Z",
-   "why": "In the first months of the Iran War, the United States used up at least half of its missile defense interceptors."
   }
  ]
 }
