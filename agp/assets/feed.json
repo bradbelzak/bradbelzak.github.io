@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-16T09:47:39.716956Z",
+ "updatedAt": "2026-12-16T20:58:57.588278Z",
  "live": true,
  "generator": "build_feed.py",
  "windowDays": 7,
@@ -45,20 +45,20 @@
    "why": "A Congressional aide confirmed to Breaking Defense that LaNeve’s nomination, which the White House put forth on Nov."
   },
   {
-   "title": "Federal prosecutors might soon get more time to pursue contracting corruption cases",
-   "url": "https://www.govexec.com/oversight/2026/12/federal-prosecutors-contracting-corruption-cases/417737/",
-   "source": "Government Executive",
-   "category": "Congress and Legislation",
-   "published": "2026-12-11T18:41:43Z",
-   "why": "The Trump administration’s contracting decisions are expected to be an oversight target for the new Democratic majorities in Congress."
-  },
-  {
    "title": "Firepower, Signature, Endurance: Primary Factors in Naval Platform Design",
    "url": "https://warontherocks.com/firepower-signature-endurance-primary-factors-in-naval-platform-design/",
    "source": "War on the Rocks",
    "category": "Geopolitics and Global Risk",
    "published": "2026-12-11T08:30:45Z",
    "why": "American command of the sea has degraded to its lowest point in 80 years."
+  },
+  {
+   "title": "Classified briefing prompts lawmakers to back faster shift to quantum-resistant encryption",
+   "url": "https://www.defenseone.com/threats/2026/12/classified-briefing-prompts-lawmakers-back-faster-shift-quantum-resistant-encryption/417710/",
+   "source": "Defense One",
+   "category": "Cyber and Technology Risk",
+   "published": "2026-12-10T18:00:00Z",
+   "why": "House lawmakers met behind closed doors with OpenAI and Anthropic."
   },
   {
    "title": "Defense One Futures, Ep. 2: ‘Robot War, Part II’",
