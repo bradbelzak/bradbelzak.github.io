@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-16T05:52:04.592563Z",
+ "updatedAt": "2026-12-16T09:47:39.716956Z",
  "live": true,
  "generator": "build_feed.py",
  "windowDays": 7,
@@ -27,6 +27,14 @@
    "category": "Trade, Tariffs and Sanctions",
    "published": "2026-12-15T21:33:58Z",
    "why": "Pressure to toughen U.S."
+  },
+  {
+   "title": "Stretched Thin: Iran, Readiness, and the First Island Chain",
+   "url": "https://warontherocks.com/stretched-thin-iran-readiness-and-the-first-island-chain/",
+   "source": "War on the Rocks",
+   "category": "Geopolitics and Global Risk",
+   "published": "2026-12-15T18:30:31Z",
+   "why": "In October 2025, Noel Williams wrote “Two Dangerous Assumptions in U.S."
   },
   {
    "title": "LaNeve’s Army Chief nomination hits Senate roadblock amid bipartisan concerns",
@@ -59,14 +67,6 @@
    "category": "Defense and National Security",
    "published": "2026-12-10T17:38:14Z",
    "why": "Ukraine and NATO are accelerating efforts to adapt to the complexities of Russian robotic warfare."
-  },
-  {
-   "title": "What Surprised Us in 2026",
-   "url": "https://warontherocks.com/what-surprised-us-in-2026/",
-   "source": "War on the Rocks",
-   "category": "Geopolitics and Global Risk",
-   "published": "2026-12-09T19:30:35Z",
-   "why": "The past year brought some major developments in international affairs, including the U.S."
   }
  ]
 }
