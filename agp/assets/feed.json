@@ -1,56 +1,48 @@
 {
- "updatedAt": "2026-12-15T15:59:20.847916Z",
+ "updatedAt": "2026-12-16T05:52:04.592563Z",
  "live": true,
  "generator": "build_feed.py",
  "windowDays": 7,
  "stories": [
   {
-   "title": "‘We’re ready to go’: Frank Pallone’s plan to charge ahead on AI, health care and more",
-   "url": "https://www.politico.com/news/2026/12/15/frank-pallone-energy-commerce-interview-01210876",
-   "source": "Politico Congress",
-   "category": "Congress and Legislation",
-   "published": "2026-12-15T09:45:00Z",
-   "why": "The incoming chair of the House Energy and Commerce Committee wants to pair legislation with oversight of the Trump administration."
+   "title": "New federal agency could oversee safety of the most powerful AI systems",
+   "url": "https://www.govexec.com/technology/2026/12/openai-proposes-new-federal-agency-ai-oversight/417812/",
+   "source": "Government Executive",
+   "category": "White House and Agencies",
+   "published": "2026-12-15T23:33:00Z",
+   "why": "OpenAI is urging Congress and the Trump administration to create a watchdog with authority to inspect AI development, set safety limits and require developers..."
   },
   {
-   "title": "Warren requests export control info ahead of Lutnick hearing",
-   "url": "https://www.politico.com/live-updates/2026/12/14/congress/warren-requests-export-control-info-ahead-of-lutnick-hearing-01209851",
-   "source": "Politico Congress",
+   "title": "House scuttles rule to advance $1.1T defense policy bill",
+   "url": "https://breakingdefense.com/2026/12/house-scuttles-rule-to-advance-1-1t-defense-policy-bill/",
+   "source": "Breaking Defense",
+   "category": "Congress and Legislation",
+   "published": "2026-12-15T22:20:09Z",
+   "why": "In less than a week, a contingent of House Republicans twice have joined with Democrats to prevent the advance of the NDAA."
+  },
+  {
+   "title": "Trump, Xi Prepare for High-Stakes Trade Talks",
+   "url": "https://foreignpolicy.com/2026/12/15/trump-xi-g20-summit-trade-truce-export-controls-nvidia-soybeans/",
+   "source": "Foreign Policy",
    "category": "Trade, Tariffs and Sanctions",
-   "published": "2026-12-14T19:14:08Z",
-   "why": "Sen."
+   "published": "2026-12-15T21:33:58Z",
+   "why": "Pressure to toughen U.S."
   },
   {
-   "title": "Iran war spending standoff",
-   "url": "https://rollcall.com/2026/12/14/iran-war-spending-standoff",
-   "source": "Roll Call",
-   "category": "Geopolitics and Global Risk",
-   "published": "2026-12-14T16:57:23Z",
-   "why": "The fate of the annual defense authorization bill could hinge on resolving a partisan standoff over a Democratic push to cut off Iran war funding."
-  },
-  {
-   "title": "Beyond the Purse: How Congress Can Restrain Trump’s War with Iran",
-   "url": "https://www.justsecurity.org/177239/how-congress-end-trump-war-iran/?utm_source=rss&utm_medium=rss&utm_campaign=how-congress-end-trump-war-iran",
-   "source": "Just Security",
+   "title": "LaNeve’s Army Chief nomination hits Senate roadblock amid bipartisan concerns",
+   "url": "https://breakingdefense.com/2026/12/laneves-army-chief-nomination-hits-senate-roadblock-amid-bipartisan-concerns/",
+   "source": "Breaking Defense",
    "category": "Congress and Legislation",
-   "published": "2026-12-14T14:21:56Z",
-   "why": "These ten actions would be mutually reinforcing in a way that builds pressure on the White House while also opening up diplomatic space for a negotiated end to..."
+   "published": "2026-12-15T17:35:00Z",
+   "why": "A Congressional aide confirmed to Breaking Defense that LaNeve’s nomination, which the White House put forth on Nov."
   },
   {
-   "title": "Trump signs funding extension, averts government shutdown",
-   "url": "https://rollcall.com/2026/12/11/funding-extension-clears-senate-avoiding-risk-of-shutdown",
-   "source": "Roll Call",
-   "category": "Congress and Legislation",
-   "published": "2026-12-11T21:08:19Z",
-   "why": "Iran war funding restrictions, Pentagon cash infusion and hemp provision not included"
-  },
-  {
-   "title": "Government shutdown averted after Senate passes stopgap funding bill",
-   "url": "https://www.govexec.com/management/2026/12/stopgap-funding-bill-avert-government-shutdown-clears-early-senate-vote/417736/",
+   "title": "Federal prosecutors might soon get more time to pursue contracting corruption cases",
+   "url": "https://www.govexec.com/oversight/2026/12/federal-prosecutors-contracting-corruption-cases/417737/",
    "source": "Government Executive",
    "category": "Congress and Legislation",
-   "published": "2026-12-11T18:24:22Z",
-   "why": "A last-minute government funding deal clears Congress, but several consequential fights over federal workforce policy are still ahead."
+   "published": "2026-12-11T18:41:43Z",
+   "why": "The Trump administration’s contracting decisions are expected to be an oversight target for the new Democratic majorities in Congress."
   },
   {
    "title": "Firepower, Signature, Endurance: Primary Factors in Naval Platform Design",
@@ -67,6 +59,14 @@
    "category": "Defense and National Security",
    "published": "2026-12-10T17:38:14Z",
    "why": "Ukraine and NATO are accelerating efforts to adapt to the complexities of Russian robotic warfare."
+  },
+  {
+   "title": "What Surprised Us in 2026",
+   "url": "https://warontherocks.com/what-surprised-us-in-2026/",
+   "source": "War on the Rocks",
+   "category": "Geopolitics and Global Risk",
+   "published": "2026-12-09T19:30:35Z",
+   "why": "The past year brought some major developments in international affairs, including the U.S."
   }
  ]
 }
