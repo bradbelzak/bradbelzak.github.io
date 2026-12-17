@@ -1,9 +1,33 @@
 {
- "updatedAt": "2026-12-16T20:58:57.588278Z",
+ "updatedAt": "2026-12-17T17:52:37.650557Z",
  "live": true,
  "generator": "build_feed.py",
  "windowDays": 7,
  "stories": [
+  {
+   "title": "Lutnick points fingers everywhere — except at himself",
+   "url": "https://www.politico.com/live-updates/2026/12/17/congress/lutnicks-blame-game-01217924",
+   "source": "Politico Congress",
+   "category": "White House and Agencies",
+   "published": "2026-12-17T15:55:24Z",
+   "why": "He laid blame at the feet of the Treasury secretary, U.S."
+  },
+  {
+   "title": "Congressional Leaders Should Make the Moral Case Against the Iran War",
+   "url": "https://foreignpolicy.com/2026/12/17/congress-iran-war-trump-blockade-voters/",
+   "source": "Foreign Policy",
+   "category": "Congress and Legislation",
+   "published": "2026-12-17T14:58:51Z",
+   "why": "The debate over U.S."
+  },
+  {
+   "title": "From the Iran war to the Mecca Pact: The Middle East’s year of strategic realignment",
+   "url": "https://breakingdefense.com/2026/12/from-the-iran-war-to-the-mecca-pact-the-middle-easts-year-of-strategic-realignment/",
+   "source": "Breaking Defense",
+   "category": "Geopolitics and Global Risk",
+   "published": "2026-12-17T08:33:00Z",
+   "why": "In a special year-end edition of the Middle East Defense Digest, Breaking Defense’s Agnes Helou looks back at the biggest regional defense developments of 2026..."
+  },
   {
    "title": "New federal agency could oversee safety of the most powerful AI systems",
    "url": "https://www.govexec.com/technology/2026/12/openai-proposes-new-federal-agency-ai-oversight/417812/",
@@ -37,36 +61,12 @@
    "why": "In October 2025, Noel Williams wrote “Two Dangerous Assumptions in U.S."
   },
   {
-   "title": "LaNeve’s Army Chief nomination hits Senate roadblock amid bipartisan concerns",
-   "url": "https://breakingdefense.com/2026/12/laneves-army-chief-nomination-hits-senate-roadblock-amid-bipartisan-concerns/",
-   "source": "Breaking Defense",
-   "category": "Congress and Legislation",
-   "published": "2026-12-15T17:35:00Z",
-   "why": "A Congressional aide confirmed to Breaking Defense that LaNeve’s nomination, which the White House put forth on Nov."
-  },
-  {
    "title": "Firepower, Signature, Endurance: Primary Factors in Naval Platform Design",
    "url": "https://warontherocks.com/firepower-signature-endurance-primary-factors-in-naval-platform-design/",
    "source": "War on the Rocks",
    "category": "Geopolitics and Global Risk",
    "published": "2026-12-11T08:30:45Z",
    "why": "American command of the sea has degraded to its lowest point in 80 years."
-  },
-  {
-   "title": "Classified briefing prompts lawmakers to back faster shift to quantum-resistant encryption",
-   "url": "https://www.defenseone.com/threats/2026/12/classified-briefing-prompts-lawmakers-back-faster-shift-quantum-resistant-encryption/417710/",
-   "source": "Defense One",
-   "category": "Cyber and Technology Risk",
-   "published": "2026-12-10T18:00:00Z",
-   "why": "House lawmakers met behind closed doors with OpenAI and Anthropic."
-  },
-  {
-   "title": "Defense One Futures, Ep. 2: ‘Robot War, Part II’",
-   "url": "https://www.defenseone.com/technology/2026/12/robot-wars-part-ii-defense-one-futures-ep-2/417690/",
-   "source": "Defense One",
-   "category": "Defense and National Security",
-   "published": "2026-12-10T17:38:14Z",
-   "why": "Ukraine and NATO are accelerating efforts to adapt to the complexities of Russian robotic warfare."
   }
  ]
 }
