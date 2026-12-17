@@ -1,16 +1,32 @@
 {
- "updatedAt": "2026-12-17T17:52:37.650557Z",
+ "updatedAt": "2026-12-17T21:08:36.764154Z",
  "live": true,
  "generator": "build_feed.py",
  "windowDays": 7,
  "stories": [
   {
-   "title": "Lutnick points fingers everywhere — except at himself",
-   "url": "https://www.politico.com/live-updates/2026/12/17/congress/lutnicks-blame-game-01217924",
-   "source": "Politico Congress",
-   "category": "White House and Agencies",
-   "published": "2026-12-17T15:55:24Z",
-   "why": "He laid blame at the feet of the Treasury secretary, U.S."
+   "title": "Outcomes from the G20 Summit",
+   "url": "https://warontherocks.com/outcomes-from-the-g20-summit/",
+   "source": "War on the Rocks",
+   "category": "Geopolitics and Global Risk",
+   "published": "2026-12-17T21:05:42Z",
+   "why": "The Group of 20 (G20) met in Miami for its annual summit on Dec."
+  },
+  {
+   "title": "Defense firms can use Chinese AI for now, but new rules may loom ahead",
+   "url": "https://www.defenseone.com/business/2026/12/defense-firms-can-use-chinese-ai-now-new-rules-may-loom-ahead/417870/",
+   "source": "Defense One",
+   "category": "Defense and National Security",
+   "published": "2026-12-17T19:19:46Z",
+   "why": "Congress and the White House eye restrictions and disclosure requirements."
+  },
+  {
+   "title": "GOP chairman: Trump needs to accept Iran restrictions in NDAA",
+   "url": "https://rollcall.com/2026/12/17/gop-chairman-trump-needs-to-accept-iran-restrictions-in-ndaa",
+   "source": "Roll Call",
+   "category": "Congress and Legislation",
+   "published": "2026-12-17T15:24:22Z",
+   "why": "Bill has been blocked three times in House in recent days"
   },
   {
    "title": "Congressional Leaders Should Make the Moral Case Against the Iran War",
@@ -37,28 +53,12 @@
    "why": "OpenAI is urging Congress and the Trump administration to create a watchdog with authority to inspect AI development, set safety limits and require developers..."
   },
   {
-   "title": "House scuttles rule to advance $1.1T defense policy bill",
-   "url": "https://breakingdefense.com/2026/12/house-scuttles-rule-to-advance-1-1t-defense-policy-bill/",
-   "source": "Breaking Defense",
-   "category": "Congress and Legislation",
-   "published": "2026-12-15T22:20:09Z",
-   "why": "In less than a week, a contingent of House Republicans twice have joined with Democrats to prevent the advance of the NDAA."
-  },
-  {
    "title": "Trump, Xi Prepare for High-Stakes Trade Talks",
    "url": "https://foreignpolicy.com/2026/12/15/trump-xi-g20-summit-trade-truce-export-controls-nvidia-soybeans/",
    "source": "Foreign Policy",
    "category": "Trade, Tariffs and Sanctions",
    "published": "2026-12-15T21:33:58Z",
    "why": "Pressure to toughen U.S."
-  },
-  {
-   "title": "Stretched Thin: Iran, Readiness, and the First Island Chain",
-   "url": "https://warontherocks.com/stretched-thin-iran-readiness-and-the-first-island-chain/",
-   "source": "War on the Rocks",
-   "category": "Geopolitics and Global Risk",
-   "published": "2026-12-15T18:30:31Z",
-   "why": "In October 2025, Noel Williams wrote “Two Dangerous Assumptions in U.S."
   },
   {
    "title": "Firepower, Signature, Endurance: Primary Factors in Naval Platform Design",
