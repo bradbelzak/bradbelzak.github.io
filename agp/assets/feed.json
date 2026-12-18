@@ -1,9 +1,25 @@
 {
- "updatedAt": "2026-12-18T01:26:26.333480Z",
+ "updatedAt": "2026-12-18T17:39:30.722716Z",
  "live": true,
  "generator": "build_feed.py",
  "windowDays": 7,
  "stories": [
+  {
+   "title": "Chhangani interviewed on Voice of America Chinese on China’s negotiating space in the US-China trade truce",
+   "url": "https://www.atlanticcouncil.org/insight-impact/in-the-news/chhangani-interviewed-on-voice-of-america-chinese-on-chinas-negotiating-space-in-the-us-china-trade-truce/",
+   "source": "Atlantic Council",
+   "category": "Geopolitics and Global Risk",
+   "published": "2026-12-18T15:21:03Z",
+   "why": "Watch the full interview here The post Chhangani interviewed on Voice of America Chinese on China’s negotiating space in the US-China trade truce appeared..."
+  },
+  {
+   "title": "To beat China in AI, permitting reform is just the beginning",
+   "url": "https://rollcall.com/2026/12/18/to-beat-china-in-ai-permitting-reform-is-just-the-beginning",
+   "source": "Roll Call",
+   "category": "Geopolitics and Global Risk",
+   "published": "2026-12-18T06:00:00Z",
+   "why": "For years, Congress and the American people watched as government bureaucracies stalled domestic energy projects while energy prices climbed and China built..."
+  },
   {
    "title": "Federal AI safety center could get a major funding boost to evaluate more models",
    "url": "https://www.govexec.com/technology/2026/12/federal-ai-safety-center-could-get-major-funding-boost-evaluate-more-models/417882/",
@@ -37,14 +53,6 @@
    "why": "The debate over U.S."
   },
   {
-   "title": "From the Iran war to the Mecca Pact: The Middle East’s year of strategic realignment",
-   "url": "https://breakingdefense.com/2026/12/from-the-iran-war-to-the-mecca-pact-the-middle-easts-year-of-strategic-realignment/",
-   "source": "Breaking Defense",
-   "category": "Geopolitics and Global Risk",
-   "published": "2026-12-17T08:33:00Z",
-   "why": "In a special year-end edition of the Middle East Defense Digest, Breaking Defense’s Agnes Helou looks back at the biggest regional defense developments of 2026..."
-  },
-  {
    "title": "New federal agency could oversee safety of the most powerful AI systems",
    "url": "https://www.govexec.com/technology/2026/12/openai-proposes-new-federal-agency-ai-oversight/417812/",
    "source": "Government Executive",
@@ -53,20 +61,12 @@
    "why": "OpenAI is urging Congress and the Trump administration to create a watchdog with authority to inspect AI development, set safety limits and require developers..."
   },
   {
-   "title": "Trump, Xi Prepare for High-Stakes Trade Talks",
-   "url": "https://foreignpolicy.com/2026/12/15/trump-xi-g20-summit-trade-truce-export-controls-nvidia-soybeans/",
-   "source": "Foreign Policy",
-   "category": "Trade, Tariffs and Sanctions",
-   "published": "2026-12-15T21:33:58Z",
-   "why": "Pressure to toughen U.S."
-  },
-  {
-   "title": "Firepower, Signature, Endurance: Primary Factors in Naval Platform Design",
-   "url": "https://warontherocks.com/firepower-signature-endurance-primary-factors-in-naval-platform-design/",
+   "title": "Stretched Thin: Iran, Readiness, and the First Island Chain",
+   "url": "https://warontherocks.com/stretched-thin-iran-readiness-and-the-first-island-chain/",
    "source": "War on the Rocks",
    "category": "Geopolitics and Global Risk",
-   "published": "2026-12-11T08:30:45Z",
-   "why": "American command of the sea has degraded to its lowest point in 80 years."
+   "published": "2026-12-15T18:30:31Z",
+   "why": "In October 2025, Noel Williams wrote “Two Dangerous Assumptions in U.S."
   }
  ]
 }
