@@ -1,9 +1,17 @@
 {
- "updatedAt": "2026-12-17T21:08:36.764154Z",
+ "updatedAt": "2026-12-18T01:26:26.333480Z",
  "live": true,
  "generator": "build_feed.py",
  "windowDays": 7,
  "stories": [
+  {
+   "title": "Federal AI safety center could get a major funding boost to evaluate more models",
+   "url": "https://www.govexec.com/technology/2026/12/federal-ai-safety-center-could-get-major-funding-boost-evaluate-more-models/417882/",
+   "source": "Government Executive",
+   "category": "Congress and Legislation",
+   "published": "2026-12-17T23:06:42Z",
+   "why": "The Trump administration and Senate appropriators have backed higher funding, but some lawmakers want to go further and make AI model evaluations mandatory."
+  },
   {
    "title": "Outcomes from the G20 Summit",
    "url": "https://warontherocks.com/outcomes-from-the-g20-summit/",
@@ -11,14 +19,6 @@
    "category": "Geopolitics and Global Risk",
    "published": "2026-12-17T21:05:42Z",
    "why": "The Group of 20 (G20) met in Miami for its annual summit on Dec."
-  },
-  {
-   "title": "Defense firms can use Chinese AI for now, but new rules may loom ahead",
-   "url": "https://www.defenseone.com/business/2026/12/defense-firms-can-use-chinese-ai-now-new-rules-may-loom-ahead/417870/",
-   "source": "Defense One",
-   "category": "Defense and National Security",
-   "published": "2026-12-17T19:19:46Z",
-   "why": "Congress and the White House eye restrictions and disclosure requirements."
   },
   {
    "title": "GOP chairman: Trump needs to accept Iran restrictions in NDAA",
