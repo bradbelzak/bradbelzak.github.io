@@ -1,16 +1,40 @@
 {
- "updatedAt": "2026-12-18T17:39:30.722716Z",
+ "updatedAt": "2026-12-18T21:04:37.990398Z",
  "live": true,
  "generator": "build_feed.py",
  "windowDays": 7,
  "stories": [
   {
-   "title": "Chhangani interviewed on Voice of America Chinese on China’s negotiating space in the US-China trade truce",
-   "url": "https://www.atlanticcouncil.org/insight-impact/in-the-news/chhangani-interviewed-on-voice-of-america-chinese-on-chinas-negotiating-space-in-the-us-china-trade-truce/",
-   "source": "Atlantic Council",
+   "title": "Democrats make plans for their first 100 days in control of Congress",
+   "url": "https://www.politico.com/news/2026/12/18/democats-congress-first-100-days-01221196",
+   "source": "Politico Congress",
+   "category": "Congress and Legislation",
+   "published": "2026-12-18T20:43:33Z",
+   "why": "Democrats are eyeing early votes on health care, tariffs and the war in Iran."
+  },
+  {
+   "title": "2026 Closes with Summits, Ceasefires, and Risks",
+   "url": "https://warontherocks.com/2026-closes-with-summits-ceasefires-and-risks/",
+   "source": "War on the Rocks",
    "category": "Geopolitics and Global Risk",
-   "published": "2026-12-18T15:21:03Z",
-   "why": "Watch the full interview here The post Chhangani interviewed on Voice of America Chinese on China’s negotiating space in the US-China trade truce appeared..."
+   "published": "2026-12-18T20:15:51Z",
+   "why": "Welcome to The Adversarial."
+  },
+  {
+   "title": "2 years of upheaval have created an opening for civil service reform. Good government experts are urging Congress not to waste it",
+   "url": "https://www.govexec.com/management/2026/12/2-years-upheaval-have-created-opening-civil-service-reform-good-government-experts-are-urging-congress-not-waste-it/417895/",
+   "source": "Government Executive",
+   "category": "Congress and Legislation",
+   "published": "2026-12-18T19:12:57Z",
+   "why": "Across recent webinars and reports, former agency HR leaders and public administration experts have laid out recommendations for overhauling the federal..."
+  },
+  {
+   "title": "Legislation to improve IRS customer service heads to the White House",
+   "url": "https://federalnewsnetwork.com/federal-newscast/2026/12/legislation-to-improve-irs-customer-service-heads-to-the-white-house/",
+   "source": "Federal News Network",
+   "category": "Congress and Legislation",
+   "published": "2026-12-18T18:58:28Z",
+   "why": "The legislation takes and builds on pieces of the Improving IRS Customer Service Act that Sen."
   },
   {
    "title": "To beat China in AI, permitting reform is just the beginning",
@@ -43,30 +67,6 @@
    "category": "Congress and Legislation",
    "published": "2026-12-17T15:24:22Z",
    "why": "Bill has been blocked three times in House in recent days"
-  },
-  {
-   "title": "Congressional Leaders Should Make the Moral Case Against the Iran War",
-   "url": "https://foreignpolicy.com/2026/12/17/congress-iran-war-trump-blockade-voters/",
-   "source": "Foreign Policy",
-   "category": "Congress and Legislation",
-   "published": "2026-12-17T14:58:51Z",
-   "why": "The debate over U.S."
-  },
-  {
-   "title": "New federal agency could oversee safety of the most powerful AI systems",
-   "url": "https://www.govexec.com/technology/2026/12/openai-proposes-new-federal-agency-ai-oversight/417812/",
-   "source": "Government Executive",
-   "category": "White House and Agencies",
-   "published": "2026-12-15T23:33:00Z",
-   "why": "OpenAI is urging Congress and the Trump administration to create a watchdog with authority to inspect AI development, set safety limits and require developers..."
-  },
-  {
-   "title": "Stretched Thin: Iran, Readiness, and the First Island Chain",
-   "url": "https://warontherocks.com/stretched-thin-iran-readiness-and-the-first-island-chain/",
-   "source": "War on the Rocks",
-   "category": "Geopolitics and Global Risk",
-   "published": "2026-12-15T18:30:31Z",
-   "why": "In October 2025, Noel Williams wrote “Two Dangerous Assumptions in U.S."
   }
  ]
 }
