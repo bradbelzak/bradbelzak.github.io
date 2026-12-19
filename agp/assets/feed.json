@@ -1,9 +1,17 @@
 {
- "updatedAt": "2026-12-19T01:12:24.277375Z",
+ "updatedAt": "2026-12-19T18:20:25.195430Z",
  "live": true,
  "generator": "build_feed.py",
  "windowDays": 7,
  "stories": [
+  {
+   "title": "House sets Monday votes on chip export controls amid Nvidia scandal",
+   "url": "https://www.politico.com/live-updates/2026/12/18/congress/house-sets-monday-votes-on-chip-export-controls-amid-nvidia-scandal-01221774",
+   "source": "Politico Congress",
+   "category": "Trade, Tariffs and Sanctions",
+   "published": "2026-12-19T02:05:56Z",
+   "why": "Versions of all five measures were included in drafts of the defense package."
+  },
   {
    "title": "Democrats make plans for their first 100 days in control of Congress",
    "url": "https://www.politico.com/news/2026/12/18/democats-congress-first-100-days-01221196",
@@ -35,14 +43,6 @@
    "category": "Congress and Legislation",
    "published": "2026-12-18T18:58:28Z",
    "why": "The legislation takes and builds on pieces of the Improving IRS Customer Service Act that Sen."
-  },
-  {
-   "title": "Chhangani joined BFM 89.9 on the proposed changes in the G20 joint declaration on trade, AI, and dollar dominance",
-   "url": "https://www.atlanticcouncil.org/insight-impact/in-the-news/chhangani-joined-bfm-89-9-on-the-proposed-changes-in-the-g20-joint-declaration-on-trade-ai-and-dollar-dominance/",
-   "source": "Atlantic Council",
-   "category": "Geopolitics and Global Risk",
-   "published": "2026-12-18T15:29:43Z",
-   "why": "Listen to the full interview here The post Chhangani joined BFM 89.9 on the proposed changes in the G20 joint declaration on trade, AI, and dollar dominance..."
   },
   {
    "title": "To beat China in AI, permitting reform is just the beginning",
