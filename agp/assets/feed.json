@@ -1,9 +1,33 @@
 {
- "updatedAt": "2026-12-19T18:20:25.195430Z",
+ "updatedAt": "2026-12-21T21:00:15.617333Z",
  "live": true,
  "generator": "build_feed.py",
  "windowDays": 7,
  "stories": [
+  {
+   "title": "A Ceasefire Gaza Still Can’t Feel – and What the New Congress Can Do",
+   "url": "https://www.justsecurity.org/180144/gaza-ceasefire-aid-new-congress/?utm_source=rss&utm_medium=rss&utm_campaign=gaza-ceasefire-aid-new-congress",
+   "source": "Just Security",
+   "category": "Congress and Legislation",
+   "published": "2026-12-21T19:29:05Z",
+   "why": "The new Congress should hold the Trump administration and Board of Peace accountable for real progress on the terms of the Gaza ceasefire."
+  },
+  {
+   "title": "A new Senate bill protects critical infrastructure from AI powered cyber attacks",
+   "url": "https://federalnewsnetwork.com/federal-newscast/2026/12/a-new-senate-bill-protects-critical-infrastructure-from-ai-powered-cyber-attacks/",
+   "source": "Federal News Network",
+   "category": "Cyber and Technology Risk",
+   "published": "2026-12-21T18:23:27Z",
+   "why": "Sen."
+  },
+  {
+   "title": "How American Allies Can Work Together on AI",
+   "url": "https://foreignpolicy.com/2026/12/21/europe-ai-frontier-models-supply-chain-american-allies/",
+   "source": "Foreign Policy",
+   "category": "Geopolitics and Global Risk",
+   "published": "2026-12-21T06:00:21Z",
+   "why": "They hold critical parts of the supply chain that makes advanced models possible."
+  },
   {
    "title": "House sets Monday votes on chip export controls amid Nvidia scandal",
    "url": "https://www.politico.com/live-updates/2026/12/18/congress/house-sets-monday-votes-on-chip-export-controls-amid-nvidia-scandal-01221774",
@@ -27,30 +51,6 @@
    "category": "Geopolitics and Global Risk",
    "published": "2026-12-18T20:15:51Z",
    "why": "Welcome to The Adversarial."
-  },
-  {
-   "title": "2 years of upheaval have created an opening for civil service reform. Good government experts are urging Congress not to waste it",
-   "url": "https://www.govexec.com/management/2026/12/2-years-upheaval-have-created-opening-civil-service-reform-good-government-experts-are-urging-congress-not-waste-it/417895/",
-   "source": "Government Executive",
-   "category": "Congress and Legislation",
-   "published": "2026-12-18T19:12:57Z",
-   "why": "Across recent webinars and reports, former agency HR leaders and public administration experts have laid out recommendations for overhauling the federal..."
-  },
-  {
-   "title": "Legislation to improve IRS customer service heads to the White House",
-   "url": "https://federalnewsnetwork.com/federal-newscast/2026/12/legislation-to-improve-irs-customer-service-heads-to-the-white-house/",
-   "source": "Federal News Network",
-   "category": "Congress and Legislation",
-   "published": "2026-12-18T18:58:28Z",
-   "why": "The legislation takes and builds on pieces of the Improving IRS Customer Service Act that Sen."
-  },
-  {
-   "title": "To beat China in AI, permitting reform is just the beginning",
-   "url": "https://rollcall.com/2026/12/18/to-beat-china-in-ai-permitting-reform-is-just-the-beginning",
-   "source": "Roll Call",
-   "category": "Geopolitics and Global Risk",
-   "published": "2026-12-18T06:00:00Z",
-   "why": "For years, Congress and the American people watched as government bureaucracies stalled domestic energy projects while energy prices climbed and China built..."
   },
   {
    "title": "Federal AI safety center could get a major funding boost to evaluate more models",
