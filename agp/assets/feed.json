@@ -1,9 +1,17 @@
 {
- "updatedAt": "2026-12-21T21:00:15.617333Z",
+ "updatedAt": "2026-12-21T23:31:20.053215Z",
  "live": true,
  "generator": "build_feed.py",
  "windowDays": 7,
  "stories": [
+  {
+   "title": "House unanimously sends chip export curbs to Trump",
+   "url": "https://www.politico.com/live-updates/2026/12/21/congress/house-passes-chip-export-controls-01223279",
+   "source": "Politico Congress",
+   "category": "Cyber and Technology Risk",
+   "published": "2026-12-21T21:40:01Z",
+   "why": "The bill is intended to make it harder for China to obtain cutting-edge semiconductor technology used to power frontier artificial intelligence."
+  },
   {
    "title": "A Ceasefire Gaza Still Can’t Feel – and What the New Congress Can Do",
    "url": "https://www.justsecurity.org/180144/gaza-ceasefire-aid-new-congress/?utm_source=rss&utm_medium=rss&utm_campaign=gaza-ceasefire-aid-new-congress",
@@ -27,14 +35,6 @@
    "category": "Geopolitics and Global Risk",
    "published": "2026-12-21T06:00:21Z",
    "why": "They hold critical parts of the supply chain that makes advanced models possible."
-  },
-  {
-   "title": "House sets Monday votes on chip export controls amid Nvidia scandal",
-   "url": "https://www.politico.com/live-updates/2026/12/18/congress/house-sets-monday-votes-on-chip-export-controls-amid-nvidia-scandal-01221774",
-   "source": "Politico Congress",
-   "category": "Trade, Tariffs and Sanctions",
-   "published": "2026-12-19T02:05:56Z",
-   "why": "Versions of all five measures were included in drafts of the defense package."
   },
   {
    "title": "Democrats make plans for their first 100 days in control of Congress",
