@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T23:31:20.053215Z",
+ "updatedAt": "2026-12-22T03:16:27.242767Z",
  "live": true,
  "generator": "build_feed.py",
  "windowDays": 7,
@@ -11,6 +11,14 @@
    "category": "Cyber and Technology Risk",
    "published": "2026-12-21T21:40:01Z",
    "why": "The bill is intended to make it harder for China to obtain cutting-edge semiconductor technology used to power frontier artificial intelligence."
+  },
+  {
+   "title": "New year, same spending fights",
+   "url": "https://rollcall.com/2026/12/21/new-year-same-spending-fights",
+   "source": "Roll Call",
+   "category": "Congress and Legislation",
+   "published": "2026-12-21T20:13:28Z",
+   "why": "While lawmakers were able to avoid a partial government shutdown, the annual defense authorization bill did not pass during the lame-duck session."
   },
   {
    "title": "A Ceasefire Gaza Still Can’t Feel – and What the New Congress Can Do",
@@ -27,14 +35,6 @@
    "category": "Cyber and Technology Risk",
    "published": "2026-12-21T18:23:27Z",
    "why": "Sen."
-  },
-  {
-   "title": "How American Allies Can Work Together on AI",
-   "url": "https://foreignpolicy.com/2026/12/21/europe-ai-frontier-models-supply-chain-american-allies/",
-   "source": "Foreign Policy",
-   "category": "Geopolitics and Global Risk",
-   "published": "2026-12-21T06:00:21Z",
-   "why": "They hold critical parts of the supply chain that makes advanced models possible."
   },
   {
    "title": "Democrats make plans for their first 100 days in control of Congress",
