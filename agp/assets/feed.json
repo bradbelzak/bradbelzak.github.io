@@ -1,9 +1,25 @@
 {
- "updatedAt": "2026-12-22T21:53:08.717863Z",
+ "updatedAt": "2026-12-23T18:56:13.676627Z",
  "live": true,
  "generator": "build_feed.py",
  "windowDays": 7,
  "stories": [
+  {
+   "title": "House leaders press financial industry on quantum-era encryption",
+   "url": "https://cyberscoop.com/house-leaders-press-financial-industry-on-quantum-era-encryption/",
+   "source": "CyberScoop",
+   "category": "Cyber and Technology Risk",
+   "published": "2026-12-23T18:15:10Z",
+   "why": "Bipartisan leaders of the House Financial Services and Intelligence committees are urging 48 banking, payments, and digital asset trade groups to launch a..."
+  },
+  {
+   "title": "The Senate rejected Trump’s pick to run GAO. Now what?",
+   "url": "https://www.politico.com/news/2026/12/23/trump-gao-watchdog-confirmation-01224764",
+   "source": "Politico Congress",
+   "category": "Congress and Legislation",
+   "published": "2026-12-23T09:45:00Z",
+   "why": "Members of both parties are eager for a steady hand willing to challenge the Trump administration for withholding federal funding Congress previously approved."
+  },
   {
    "title": "White House tells agencies to enforce existing laws on AI",
    "url": "https://www.govexec.com/technology/2026/12/white-house-tells-agencies-enforce-existing-laws-ai/417964/",
@@ -29,28 +45,12 @@
    "why": "The bill is intended to make it harder for China to obtain cutting-edge semiconductor technology used to power frontier artificial intelligence."
   },
   {
-   "title": "Senate leaves Trump’s pick for national cyber director unconfirmed",
-   "url": "https://www.govexec.com/technology/2026/12/senate-leaves-national-cyber-director-unconfirmed/417938/",
-   "source": "Government Executive",
-   "category": "Cyber and Technology Risk",
-   "published": "2026-12-21T21:06:00Z",
-   "why": "Senators adjourned early Sunday without confirming Kirsten Davies to the National Cyber Director role."
-  },
-  {
    "title": "New year, same spending fights",
    "url": "https://rollcall.com/2026/12/21/new-year-same-spending-fights",
    "source": "Roll Call",
    "category": "Congress and Legislation",
    "published": "2026-12-21T20:13:28Z",
    "why": "While lawmakers were able to avoid a partial government shutdown, the annual defense authorization bill did not pass during the lame-duck session."
-  },
-  {
-   "title": "Senate sends Trump bill to extend contentious foreign surveillance program through June",
-   "url": "https://www.defenseone.com/policy/2026/12/senate-sends-trump-bill-extend-contentious-foreign-surveillance-program-through-june/417945/",
-   "source": "Defense One",
-   "category": "Congress and Legislation",
-   "published": "2026-12-20T19:06:48Z",
-   "why": "Sen."
   },
   {
    "title": "2026 Closes with Summits, Ceasefires, and Risks",
