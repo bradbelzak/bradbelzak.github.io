@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T18:56:13.676627Z",
+ "updatedAt": "2026-12-23T21:53:51.520625Z",
  "live": true,
  "generator": "build_feed.py",
  "windowDays": 7,
@@ -11,6 +11,14 @@
    "category": "Cyber and Technology Risk",
    "published": "2026-12-23T18:15:10Z",
    "why": "Bipartisan leaders of the House Financial Services and Intelligence committees are urging 48 banking, payments, and digital asset trade groups to launch a..."
+  },
+  {
+   "title": "The defense-industrial reset of tomorrow’s battlefield: Lessons learned from the war with Iran",
+   "url": "https://www.atlanticcouncil.org/in-depth-research-reports/report/the-defense-industrial-reset-of-tomorrows-battlefield-lessons-learned-from-the-war-with-iran/",
+   "source": "Atlantic Council",
+   "category": "Geopolitics and Global Risk",
+   "published": "2026-12-23T15:00:00Z",
+   "why": "The United States entered the war against Iran from a position of strength."
   },
   {
    "title": "The Senate rejected Trump’s pick to run GAO. Now what?",
@@ -35,14 +43,6 @@
    "category": "Trade, Tariffs and Sanctions",
    "published": "2026-12-22T11:00:00Z",
    "why": "Sanctions against MiraclePlus reveal how Beijing operates a systemic talent-recruitment pipeline targeting American AI engineers, forcing U.S."
-  },
-  {
-   "title": "House unanimously sends chip export curbs to Trump",
-   "url": "https://www.politico.com/live-updates/2026/12/21/congress/house-passes-chip-export-controls-01223279",
-   "source": "Politico Congress",
-   "category": "Cyber and Technology Risk",
-   "published": "2026-12-21T21:40:01Z",
-   "why": "The bill is intended to make it harder for China to obtain cutting-edge semiconductor technology used to power frontier artificial intelligence."
   },
   {
    "title": "New year, same spending fights",
