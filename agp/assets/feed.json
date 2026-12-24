@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T02:28:15.578444Z",
+ "updatedAt": "2026-12-24T18:39:05.089826Z",
  "live": true,
  "generator": "build_feed.py",
  "windowDays": 7,
@@ -27,6 +27,14 @@
    "category": "Congress and Legislation",
    "published": "2026-12-23T09:45:00Z",
    "why": "Members of both parties are eager for a steady hand willing to challenge the Trump administration for withholding federal funding Congress previously approved."
+  },
+  {
+   "title": "2026 in 15 Conversations: Our Staff’s Favorite Members-Only Episodes and Newsletters",
+   "url": "https://warontherocks.com/2026-in-15-conversations-our-staffs-favorite-members-only-episodes-and-newsletters/",
+   "source": "War on the Rocks",
+   "category": "Geopolitics and Global Risk",
+   "published": "2026-12-23T08:30:41Z",
+   "why": "What a year."
   },
   {
    "title": "White House tells agencies to enforce existing laws on AI",
@@ -59,14 +67,6 @@
    "category": "Geopolitics and Global Risk",
    "published": "2026-12-18T20:15:51Z",
    "why": "Welcome to The Adversarial."
-  },
-  {
-   "title": "Outcomes from the G20 Summit",
-   "url": "https://warontherocks.com/outcomes-from-the-g20-summit/",
-   "source": "War on the Rocks",
-   "category": "Geopolitics and Global Risk",
-   "published": "2026-12-17T21:05:42Z",
-   "why": "The Group of 20 (G20) met in Miami for its annual summit on Dec."
   }
  ]
 }
