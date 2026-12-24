@@ -1,9 +1,17 @@
 {
- "updatedAt": "2026-12-23T21:53:51.520625Z",
+ "updatedAt": "2026-12-24T02:28:15.578444Z",
  "live": true,
  "generator": "build_feed.py",
  "windowDays": 7,
  "stories": [
+  {
+   "title": "Is the Juice Worth the Squeeze With Export Controls?",
+   "url": "https://foreignpolicy.com/2026/12/23/chips-ai-exports-trump-act-semiconductor/",
+   "source": "Foreign Policy",
+   "category": "Trade, Tariffs and Sanctions",
+   "published": "2026-12-23T22:04:14Z",
+   "why": "More aggressive measures on chips risk retaliation from Beijing and alienation from allies."
+  },
   {
    "title": "House leaders press financial industry on quantum-era encryption",
    "url": "https://cyberscoop.com/house-leaders-press-financial-industry-on-quantum-era-encryption/",
@@ -11,14 +19,6 @@
    "category": "Cyber and Technology Risk",
    "published": "2026-12-23T18:15:10Z",
    "why": "Bipartisan leaders of the House Financial Services and Intelligence committees are urging 48 banking, payments, and digital asset trade groups to launch a..."
-  },
-  {
-   "title": "The defense-industrial reset of tomorrow’s battlefield: Lessons learned from the war with Iran",
-   "url": "https://www.atlanticcouncil.org/in-depth-research-reports/report/the-defense-industrial-reset-of-tomorrows-battlefield-lessons-learned-from-the-war-with-iran/",
-   "source": "Atlantic Council",
-   "category": "Geopolitics and Global Risk",
-   "published": "2026-12-23T15:00:00Z",
-   "why": "The United States entered the war against Iran from a position of strength."
   },
   {
    "title": "The Senate rejected Trump’s pick to run GAO. Now what?",
