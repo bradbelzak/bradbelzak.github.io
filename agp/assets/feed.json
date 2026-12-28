@@ -1,9 +1,33 @@
 {
- "updatedAt": "2026-12-25T21:55:16.365347Z",
+ "updatedAt": "2026-12-28T22:18:32.097535Z",
  "live": true,
  "generator": "build_feed.py",
  "windowDays": 7,
  "stories": [
+  {
+   "title": "Senate Armed Services Committee lines up Iran hearings in January",
+   "url": "https://federalnewsnetwork.com/federal-newscast/2026/12/senate-armed-services-committee-lines-up-iran-hearings-in-january/",
+   "source": "Federal News Network",
+   "category": "Congress and Legislation",
+   "published": "2026-12-28T18:24:52Z",
+   "why": "The panel will also hold a hearing on DoD’s business practices with Deputy Defense Secretary Steve Feinberg."
+  },
+  {
+   "title": "F-35 fighters and small diameter bombs: Here’s how the US says it struck a weapons facility in Cuba",
+   "url": "https://breakingdefense.com/2026/12/f-35-fighters-and-small-diameter-bombs-heres-how-the-us-said-it-struck-cuba/",
+   "source": "Breaking Defense",
+   "category": "Congress and Legislation",
+   "published": "2026-12-28T18:01:18Z",
+   "why": "The administration defended the strike as necessary to counter a weapons threat near US shores, while Havana and lawmakers in both parties questioned its..."
+  },
+  {
+   "title": "Ukraine’s Medics Are Innovating on the Battlefield While U.S. Military Medicine Is Missing in Action",
+   "url": "https://warontherocks.com/ukraines-medics-are-innovating-on-the-battlefield-while-u-s-military-medicine-is-missing-in-action/",
+   "source": "War on the Rocks",
+   "category": "Geopolitics and Global Risk",
+   "published": "2026-12-28T08:30:11Z",
+   "why": "Over four years of total war, Ukraine has become the world’s most compelling and consequential test bed for battlefield medicine."
+  },
   {
    "title": "What Has Trump’s Trade War Ever Done For Us?",
    "url": "https://foreignpolicy.com/2026/12/25/trump-trade-war-tariffs-second-term-deficit-china/",
@@ -13,12 +37,12 @@
    "why": "Two years of ever-expanding tariffs haven't achieved the administration's goals."
   },
   {
-   "title": "Is the Juice Worth the Squeeze With Export Controls?",
-   "url": "https://foreignpolicy.com/2026/12/23/chips-ai-exports-trump-act-semiconductor/",
-   "source": "Foreign Policy",
-   "category": "Trade, Tariffs and Sanctions",
-   "published": "2026-12-23T22:04:14Z",
-   "why": "More aggressive measures on chips risk retaliation from Beijing and alienation from allies."
+   "title": "Pentagon will hire firms to help execute cyber operations, new strategy says",
+   "url": "https://www.defenseone.com/policy/2026/12/pentagon-firms-cyber-operations-strategy/417984/",
+   "source": "Defense One",
+   "category": "Cyber and Technology Risk",
+   "published": "2026-12-24T15:00:00Z",
+   "why": "An unclassified summary of the long-awaited cybersecurity framework mentions AI, but not Russia."
   },
   {
    "title": "House leaders press financial industry on quantum-era encryption",
@@ -27,14 +51,6 @@
    "category": "Cyber and Technology Risk",
    "published": "2026-12-23T18:15:10Z",
    "why": "Bipartisan leaders of the House Financial Services and Intelligence committees are urging 48 banking, payments, and digital asset trade groups to launch a..."
-  },
-  {
-   "title": "The Senate rejected Trump’s pick to run GAO. Now what?",
-   "url": "https://www.politico.com/news/2026/12/23/trump-gao-watchdog-confirmation-01224764",
-   "source": "Politico Congress",
-   "category": "Congress and Legislation",
-   "published": "2026-12-23T09:45:00Z",
-   "why": "Members of both parties are eager for a steady hand willing to challenge the Trump administration for withholding federal funding Congress previously approved."
   },
   {
    "title": "2026 in 15 Conversations: Our Staff’s Favorite Members-Only Episodes and Newsletters",
@@ -51,22 +67,6 @@
    "category": "White House and Agencies",
    "published": "2026-12-22T21:32:59Z",
    "why": "A Trump administration memo highlights four broad AI risks, including cyberattacks and threats to national security."
-  },
-  {
-   "title": "Beijing is recruiting the engineers behind American AI",
-   "url": "https://cyberscoop.com/china-recruiting-american-ai-engineers-miracleplus-sanctions-opinion-op-ed/",
-   "source": "CyberScoop",
-   "category": "Trade, Tariffs and Sanctions",
-   "published": "2026-12-22T11:00:00Z",
-   "why": "Sanctions against MiraclePlus reveal how Beijing operates a systemic talent-recruitment pipeline targeting American AI engineers, forcing U.S."
-  },
-  {
-   "title": "New year, same spending fights",
-   "url": "https://rollcall.com/2026/12/21/new-year-same-spending-fights",
-   "source": "Roll Call",
-   "category": "Congress and Legislation",
-   "published": "2026-12-21T20:13:28Z",
-   "why": "While lawmakers were able to avoid a partial government shutdown, the annual defense authorization bill did not pass during the lame-duck session."
   }
  ]
 }
