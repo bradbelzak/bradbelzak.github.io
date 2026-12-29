@@ -1,9 +1,17 @@
 {
- "updatedAt": "2026-12-29T19:51:57.503692Z",
+ "updatedAt": "2026-12-29T22:40:44.463209Z",
  "live": true,
  "generator": "build_feed.py",
  "windowDays": 7,
  "stories": [
+  {
+   "title": "The Year That AI Warped the Global Order",
+   "url": "https://foreignpolicy.com/2026/12/29/ai-geopolitics-technology-democracy-us-china-global-south/",
+   "source": "Foreign Policy",
+   "category": "Geopolitics and Global Risk",
+   "published": "2026-12-29T12:00:20Z",
+   "why": "How the technology is affecting countries beyond the United States and China."
+  },
   {
    "title": "In 2027, the hardest part of remediation will be the fix itself",
    "url": "https://cyberscoop.com/2027-software-vulnerability-remediation-ai-supply-chain-sonatype-op-ed/",
@@ -11,14 +19,6 @@
    "category": "Cyber and Technology Risk",
    "published": "2026-12-29T11:00:00Z",
    "why": "AI is accelerating the discovery of software flaws, but fixing them inside interconnected dependencies and rapidly growing AI model supply chains will pose the..."
-  },
-  {
-   "title": "Senate Armed Services Committee lines up Iran hearings in January",
-   "url": "https://federalnewsnetwork.com/federal-newscast/2026/12/senate-armed-services-committee-lines-up-iran-hearings-in-january/",
-   "source": "Federal News Network",
-   "category": "Congress and Legislation",
-   "published": "2026-12-28T18:24:52Z",
-   "why": "The panel will also hold a hearing on DoD’s business practices with Deputy Defense Secretary Steve Feinberg."
   },
   {
    "title": "F-35 fighters and small diameter bombs: Here’s how the US says it struck a weapons facility in Cuba",
@@ -35,6 +35,14 @@
    "category": "Geopolitics and Global Risk",
    "published": "2026-12-28T08:30:11Z",
    "why": "Over four years of total war, Ukraine has become the world’s most compelling and consequential test bed for battlefield medicine."
+  },
+  {
+   "title": "Nvidia Chips to China: Timeline of What Trump Administration Officials Knew, and When They Knew It",
+   "url": "https://www.justsecurity.org/166538/nvidia-chips-china-what-trump-admin-knew/?utm_source=rss&utm_medium=rss&utm_campaign=nvidia-chips-china-what-trump-admin-knew",
+   "source": "Just Security",
+   "category": "Geopolitics and Global Risk",
+   "published": "2026-12-27T12:52:32Z",
+   "why": "A timeline that provides all the relevant warnings, actions, and inactions on the part of the Trump administration, including recent remedies to address past..."
   },
   {
    "title": "Pentagon will hire firms to help execute cyber operations, new strategy says",
@@ -59,14 +67,6 @@
    "category": "Geopolitics and Global Risk",
    "published": "2026-12-23T08:30:41Z",
    "why": "What a year."
-  },
-  {
-   "title": "White House tells agencies to enforce existing laws on AI",
-   "url": "https://www.govexec.com/technology/2026/12/white-house-tells-agencies-enforce-existing-laws-ai/417964/",
-   "source": "Government Executive",
-   "category": "White House and Agencies",
-   "published": "2026-12-22T21:32:59Z",
-   "why": "A Trump administration memo highlights four broad AI risks, including cyberattacks and threats to national security."
   }
  ]
 }
