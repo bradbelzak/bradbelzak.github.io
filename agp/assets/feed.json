@@ -1,16 +1,24 @@
 {
- "updatedAt": "2026-12-29T22:40:44.463209Z",
+ "updatedAt": "2026-12-30T19:25:07.233583Z",
  "live": true,
  "generator": "build_feed.py",
  "windowDays": 7,
  "stories": [
   {
-   "title": "The Year That AI Warped the Global Order",
-   "url": "https://foreignpolicy.com/2026/12/29/ai-geopolitics-technology-democracy-us-china-global-south/",
-   "source": "Foreign Policy",
-   "category": "Geopolitics and Global Risk",
-   "published": "2026-12-29T12:00:20Z",
-   "why": "How the technology is affecting countries beyond the United States and China."
+   "title": "How AI can help federal cyber defenders outpace adversaries",
+   "url": "https://cyberscoop.com/ai-federal-cyber-defenders-outpace-adversaries-crogl-op-ed/",
+   "source": "CyberScoop",
+   "category": "Cyber and Technology Risk",
+   "published": "2026-12-30T11:00:00Z",
+   "why": "Federal security teams can use AI to piece together evidence across fragmented systems, helping agencies contain AI-enabled intrusions quickly without..."
+  },
+  {
+   "title": "Launch and funding uncertainty loom over new White House space security strategy",
+   "url": "https://www.govexec.com/defense/2026/12/launch-and-funding-uncertainty-loom-over-new-white-house-space-security-strategy/418021/",
+   "source": "Government Executive",
+   "category": "White House and Agencies",
+   "published": "2026-12-30T09:19:23Z",
+   "why": "The strategy lays an aggressive U.S."
   },
   {
    "title": "In 2027, the hardest part of remediation will be the fix itself",
@@ -53,20 +61,12 @@
    "why": "An unclassified summary of the long-awaited cybersecurity framework mentions AI, but not Russia."
   },
   {
-   "title": "House leaders press financial industry on quantum-era encryption",
-   "url": "https://cyberscoop.com/house-leaders-press-financial-industry-on-quantum-era-encryption/",
-   "source": "CyberScoop",
-   "category": "Cyber and Technology Risk",
-   "published": "2026-12-23T18:15:10Z",
-   "why": "Bipartisan leaders of the House Financial Services and Intelligence committees are urging 48 banking, payments, and digital asset trade groups to launch a..."
-  },
-  {
-   "title": "2026 in 15 Conversations: Our Staff’s Favorite Members-Only Episodes and Newsletters",
-   "url": "https://warontherocks.com/2026-in-15-conversations-our-staffs-favorite-members-only-episodes-and-newsletters/",
+   "title": "All I Want for Christmas Is Fungible Counter Drone Systems",
+   "url": "https://warontherocks.com/cogs-of-war/all-i-want-for-christmas-is-fungible-counter-drone-systems/",
    "source": "War on the Rocks",
    "category": "Geopolitics and Global Risk",
-   "published": "2026-12-23T08:30:41Z",
-   "why": "What a year."
+   "published": "2026-12-24T09:00:45Z",
+   "why": "As currently configured, the U.S."
   }
  ]
 }
