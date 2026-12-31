@@ -1,9 +1,25 @@
 {
- "updatedAt": "2026-12-31T02:31:44.463081Z",
+ "updatedAt": "2026-12-31T19:46:07.816395Z",
  "live": true,
  "generator": "build_feed.py",
  "windowDays": 7,
  "stories": [
+  {
+   "title": "Jeffries remains noncommittal on preserving China select committee",
+   "url": "https://www.politico.com/news/2026/12/31/jeffries-china-select-committee-decision-01231784",
+   "source": "Politico Congress",
+   "category": "Geopolitics and Global Risk",
+   "published": "2026-12-31T17:50:27Z",
+   "why": "Incoming Speaker Hakeem Jeffries’ office on Thursday punted the issue to sometime “early in the new Congress” and left the door open for possible changes to..."
+  },
+  {
+   "title": "Kremlin-linked tech is Putin’s secret weapon in Russia’s shadow war",
+   "url": "https://www.atlanticcouncil.org/blogs/ukrainealert/kremlin-linked-tech-is-putins-secret-weapon-in-russias-shadow-war/",
+   "source": "Atlantic Council",
+   "category": "Geopolitics and Global Risk",
+   "published": "2026-12-31T13:28:46Z",
+   "why": "Kremlin-linked tech poses a growing security threat that requires additional scrutiny as Russian President Vladimir Putin looks to escalate his shadow war..."
+  },
   {
    "title": "Congress passed a major housing bill in July — now agencies face action deadlines",
    "url": "https://federalnewsnetwork.com/facilities-construction/2026/12/congress-passed-a-major-housing-bill-in-july-now-agencies-face-action-deadlines/",
@@ -37,14 +53,6 @@
    "why": "AI is accelerating the discovery of software flaws, but fixing them inside interconnected dependencies and rapidly growing AI model supply chains will pose the..."
   },
   {
-   "title": "F-35 fighters and small diameter bombs: Here’s how the US says it struck a weapons facility in Cuba",
-   "url": "https://breakingdefense.com/2026/12/f-35-fighters-and-small-diameter-bombs-heres-how-the-us-said-it-struck-cuba/",
-   "source": "Breaking Defense",
-   "category": "Congress and Legislation",
-   "published": "2026-12-28T18:01:18Z",
-   "why": "The administration defended the strike as necessary to counter a weapons threat near US shores, while Havana and lawmakers in both parties questioned its..."
-  },
-  {
    "title": "Ukraine’s Medics Are Innovating on the Battlefield While U.S. Military Medicine Is Missing in Action",
    "url": "https://warontherocks.com/ukraines-medics-are-innovating-on-the-battlefield-while-u-s-military-medicine-is-missing-in-action/",
    "source": "War on the Rocks",
@@ -53,20 +61,12 @@
    "why": "Over four years of total war, Ukraine has become the world’s most compelling and consequential test bed for battlefield medicine."
   },
   {
-   "title": "Pentagon will hire firms to help execute cyber operations, new strategy says",
-   "url": "https://www.defenseone.com/policy/2026/12/pentagon-firms-cyber-operations-strategy/417984/",
-   "source": "Defense One",
-   "category": "Cyber and Technology Risk",
-   "published": "2026-12-24T15:00:00Z",
-   "why": "An unclassified summary of the long-awaited cybersecurity framework mentions AI, but not Russia."
-  },
-  {
-   "title": "All I Want for Christmas Is Fungible Counter Drone Systems",
-   "url": "https://warontherocks.com/cogs-of-war/all-i-want-for-christmas-is-fungible-counter-drone-systems/",
-   "source": "War on the Rocks",
+   "title": "Nvidia Chips to China: Timeline of What Trump Administration Officials Knew, and When They Knew It",
+   "url": "https://www.justsecurity.org/166538/nvidia-chips-china-what-trump-admin-knew/?utm_source=rss&utm_medium=rss&utm_campaign=nvidia-chips-china-what-trump-admin-knew",
+   "source": "Just Security",
    "category": "Geopolitics and Global Risk",
-   "published": "2026-12-24T09:00:45Z",
-   "why": "As currently configured, the U.S."
+   "published": "2026-12-27T12:52:32Z",
+   "why": "A timeline that provides all the relevant warnings, actions, and inactions on the part of the Trump administration, including recent remedies to address past..."
   }
  ]
 }
