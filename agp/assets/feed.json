@@ -1,9 +1,17 @@
 {
- "updatedAt": "2026-12-30T19:25:07.233583Z",
+ "updatedAt": "2026-12-31T02:31:44.463081Z",
  "live": true,
  "generator": "build_feed.py",
  "windowDays": 7,
  "stories": [
+  {
+   "title": "Congress passed a major housing bill in July — now agencies face action deadlines",
+   "url": "https://federalnewsnetwork.com/facilities-construction/2026/12/congress-passed-a-major-housing-bill-in-july-now-agencies-face-action-deadlines/",
+   "source": "Federal News Network",
+   "category": "Congress and Legislation",
+   "published": "2026-12-31T00:28:13Z",
+   "why": "\"It took us a while to dig us into this housing shortage hole, and it'll take a while to dig us out of it,\" Dennis Shea said."
+  },
   {
    "title": "How AI can help federal cyber defenders outpace adversaries",
    "url": "https://cyberscoop.com/ai-federal-cyber-defenders-outpace-adversaries-crogl-op-ed/",
@@ -43,14 +51,6 @@
    "category": "Geopolitics and Global Risk",
    "published": "2026-12-28T08:30:11Z",
    "why": "Over four years of total war, Ukraine has become the world’s most compelling and consequential test bed for battlefield medicine."
-  },
-  {
-   "title": "Nvidia Chips to China: Timeline of What Trump Administration Officials Knew, and When They Knew It",
-   "url": "https://www.justsecurity.org/166538/nvidia-chips-china-what-trump-admin-knew/?utm_source=rss&utm_medium=rss&utm_campaign=nvidia-chips-china-what-trump-admin-knew",
-   "source": "Just Security",
-   "category": "Geopolitics and Global Risk",
-   "published": "2026-12-27T12:52:32Z",
-   "why": "A timeline that provides all the relevant warnings, actions, and inactions on the part of the Trump administration, including recent remedies to address past..."
   },
   {
    "title": "Pentagon will hire firms to help execute cyber operations, new strategy says",
