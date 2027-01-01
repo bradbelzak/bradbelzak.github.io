@@ -1,16 +1,16 @@
 {
- "updatedAt": "2026-12-31T22:37:21.758793Z",
+ "updatedAt": "2027-01-01T19:44:31.798775Z",
  "live": true,
  "generator": "build_feed.py",
  "windowDays": 7,
  "stories": [
   {
-   "title": "Most Read War on the Rocks Articles of 2026",
-   "url": "https://warontherocks.com/most-read-war-on-the-rocks-articles-of-2026/",
+   "title": "Old Advice on Technology for a New Year",
+   "url": "https://warontherocks.com/cogs-of-war/old-advice-on-technology-for-a-new-year/",
    "source": "War on the Rocks",
-   "category": "Geopolitics and Global Risk",
-   "published": "2026-12-31T20:15:38Z",
-   "why": "As we bid farewell to 2026, it’s time to pause and reflect on which stories resonated most with War on the Rocks readers this year."
+   "category": "Congress and Legislation",
+   "published": "2027-01-01T09:00:09Z",
+   "why": "Editor’s Note: Cogs of War proudly deals in the specifics of defense technology and the defense industrial base."
   },
   {
    "title": "Kremlin-linked tech is Putin’s secret weapon in Russia’s shadow war",
