@@ -1,9 +1,49 @@
 {
- "updatedAt": "2027-01-01T19:44:31.798775Z",
+ "updatedAt": "2027-01-02T02:38:47.721469Z",
  "live": true,
  "generator": "build_feed.py",
  "windowDays": 7,
  "stories": [
+  {
+   "title": "Democrats face choice on how hard to fight Iran war",
+   "url": "https://www.politico.com/news/2027/01/01/democrats-war-powers-cuba-iran-01232388",
+   "source": "Politico Congress",
+   "category": "Geopolitics and Global Risk",
+   "published": "2027-01-02T02:08:41Z",
+   "why": "The party’s current strategy would allow the president to veto the legislation."
+  },
+  {
+   "title": "US, Israel launch new wave of strikes on Iran, as conflict flares in new year",
+   "url": "https://breakingdefense.com/2027/01/us-israel-launch-new-wave-of-strikes-on-iran-as-conflict-flares-in-new-year/",
+   "source": "Breaking Defense",
+   "category": "Geopolitics and Global Risk",
+   "published": "2027-01-02T00:43:33Z",
+   "why": "The strikes reportedly targeted Iran’s top leader."
+  },
+  {
+   "title": "Federal employees brace for another year of change",
+   "url": "https://federalnewsnetwork.com/workforce/2027/01/federal-employees-brace-for-another-year-of-change/",
+   "source": "Federal News Network",
+   "category": "Congress and Legislation",
+   "published": "2027-01-02T00:16:06Z",
+   "why": "Personnel regulations, congressional oversight and ongoing lawsuits could all bring significant shifts for federal employees in the new year."
+  },
+  {
+   "title": "House Democrats plan early votes targeting Trump’s Medicaid cuts, war powers and Canada tariffs",
+   "url": "https://www.politico.com/news/2027/01/01/house-democrats-rules-first-bills-01232379",
+   "source": "Politico Congress",
+   "category": "Trade, Tariffs and Sanctions",
+   "published": "2027-01-01T23:52:55Z",
+   "why": "The bills will be teed up for the floor as part of a rules package set for adoption Sunday."
+  },
+  {
+   "title": "House rules package reflects Democrats' priorities on oversight, legislation, conduct",
+   "url": "https://rollcall.com/2027/01/01/house-rules-package-reflects-democrats-priorities-on-oversight-legislation-conduct",
+   "source": "Roll Call",
+   "category": "Congress and Legislation",
+   "published": "2027-01-01T17:44:28Z",
+   "why": "Democrats also propose stricter sexual harassment, anti-corruption measures"
+  },
   {
    "title": "Old Advice on Technology for a New Year",
    "url": "https://warontherocks.com/cogs-of-war/old-advice-on-technology-for-a-new-year/",
@@ -11,30 +51,6 @@
    "category": "Congress and Legislation",
    "published": "2027-01-01T09:00:09Z",
    "why": "Editor’s Note: Cogs of War proudly deals in the specifics of defense technology and the defense industrial base."
-  },
-  {
-   "title": "Kremlin-linked tech is Putin’s secret weapon in Russia’s shadow war",
-   "url": "https://www.atlanticcouncil.org/blogs/ukrainealert/kremlin-linked-tech-is-putins-secret-weapon-in-russias-shadow-war/",
-   "source": "Atlantic Council",
-   "category": "Geopolitics and Global Risk",
-   "published": "2026-12-31T13:28:46Z",
-   "why": "Kremlin-linked tech poses a growing security threat that requires additional scrutiny as Russian President Vladimir Putin looks to escalate his shadow war..."
-  },
-  {
-   "title": "Congress passed a major housing bill in July — now agencies face action deadlines",
-   "url": "https://federalnewsnetwork.com/facilities-construction/2026/12/congress-passed-a-major-housing-bill-in-july-now-agencies-face-action-deadlines/",
-   "source": "Federal News Network",
-   "category": "Congress and Legislation",
-   "published": "2026-12-31T00:28:13Z",
-   "why": "\"It took us a while to dig us into this housing shortage hole, and it'll take a while to dig us out of it,\" Dennis Shea said."
-  },
-  {
-   "title": "How AI can help federal cyber defenders outpace adversaries",
-   "url": "https://cyberscoop.com/ai-federal-cyber-defenders-outpace-adversaries-crogl-op-ed/",
-   "source": "CyberScoop",
-   "category": "Cyber and Technology Risk",
-   "published": "2026-12-30T11:00:00Z",
-   "why": "Federal security teams can use AI to piece together evidence across fragmented systems, helping agencies contain AI-enabled intrusions quickly without..."
   },
   {
    "title": "Launch and funding uncertainty loom over new White House space security strategy",
@@ -45,28 +61,12 @@
    "why": "The strategy lays an aggressive U.S."
   },
   {
-   "title": "In 2027, the hardest part of remediation will be the fix itself",
-   "url": "https://cyberscoop.com/2027-software-vulnerability-remediation-ai-supply-chain-sonatype-op-ed/",
-   "source": "CyberScoop",
-   "category": "Cyber and Technology Risk",
-   "published": "2026-12-29T11:00:00Z",
-   "why": "AI is accelerating the discovery of software flaws, but fixing them inside interconnected dependencies and rapidly growing AI model supply chains will pose the..."
-  },
-  {
    "title": "Ukraine’s Medics Are Innovating on the Battlefield While U.S. Military Medicine Is Missing in Action",
    "url": "https://warontherocks.com/ukraines-medics-are-innovating-on-the-battlefield-while-u-s-military-medicine-is-missing-in-action/",
    "source": "War on the Rocks",
    "category": "Geopolitics and Global Risk",
    "published": "2026-12-28T08:30:11Z",
    "why": "Over four years of total war, Ukraine has become the world’s most compelling and consequential test bed for battlefield medicine."
-  },
-  {
-   "title": "Nvidia Chips to China: Timeline of What Trump Administration Officials Knew, and When They Knew It",
-   "url": "https://www.justsecurity.org/166538/nvidia-chips-china-what-trump-admin-knew/?utm_source=rss&utm_medium=rss&utm_campaign=nvidia-chips-china-what-trump-admin-knew",
-   "source": "Just Security",
-   "category": "Geopolitics and Global Risk",
-   "published": "2026-12-27T12:52:32Z",
-   "why": "A timeline that provides all the relevant warnings, actions, and inactions on the part of the Trump administration, including recent remedies to address past..."
   }
  ]
 }
